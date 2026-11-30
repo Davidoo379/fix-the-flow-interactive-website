@@ -1,0 +1,25 @@
+{
+  "name": "fix-the-flow-interactive-website",
+  "version": "1.0.0",
+  "description": "Ontwerp en maak een interactieve website voor een opdrachtgever.",
+  "main": "index.js",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Davidoo379/fix-the-flow-interactive-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Davidoo379/fix-the-flow-interactive-website/issues"
+  },
+  "homepage": "https://github.com/Davidoo379/fix-the-flow-interactive-website#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}

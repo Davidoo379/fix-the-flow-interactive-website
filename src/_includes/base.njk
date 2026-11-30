@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <link
+      rel="icon"
+      href="{{'/assets/favicon/favicon.ico' | url}}"
+      sizes="48x48"
+    >
+    <link
+      rel="stylesheet"
+      href="https://davidoo379.github.io/look-and-feel-styleguide/styleguide.css"
+    >
+    <link rel="stylesheet" href="{{ '/styles/atoms.css' | url }}">
+    <link rel="stylesheet" href="{{ '/styles/molecules.css' | url }}">
+    <link rel="stylesheet" href="{{ '/styles/organisms.css' | url }}">
+    <link rel="stylesheet" href="{{ '/styles/templates.css' | url }}">
+    <link rel="stylesheet" href="{{ '/styles/pages.css' | url }}">
+    <script src="{{ '/scripts/script.js' | url }}" defer></script>
+  </head>
+  <body>
+    <header></header>
+    {{ content | safe }}
+    <aside></aside>
+  </body>
+</html>
