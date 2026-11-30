@@ -1,0 +1,52 @@
+---
+title: Pediaconnect
+layout: "base.njk"
+
+---
+
+<fieldset class="searchable-options" id="searchable-options-1">
+  <legend>Title:</legend>
+  <div class="searchable-options-header">
+    <p>(select a specialism)</p>
+    <button
+      type="button"
+      commandfor="searchable-options-1"
+      command="--toggle"
+    >
+      {% include "svgs/arrow-down.njk" %}
+    </button>
+  </div>
+  <div class="searchable-options-list">
+    <search class="search-field">
+      <label for="search-options">
+        <input
+          type="search"
+          name="search-options"
+          id="search-options"
+          placeholder="Search"
+        >
+      </label>
+      <button
+        class="button-plain"
+        type="search"
+      >
+        {% include "svgs/magnifying-glass.njk" %}
+      </button>
+    </search>
+    <ul>
+      {% for option in specialisms %}
+        <li class="icon-label">
+          <input
+            class="hollow-checkbox"
+            type="radio"
+            name="specialism"
+            id="{{ option | kebab}}"
+            commandfor="searchable-options-1"
+            command="--select"
+          >
+          <label for="{{ option | kebab}}">{{ option }}</label>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</fieldset>

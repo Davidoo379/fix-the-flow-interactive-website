@@ -1,0 +1,42 @@
+/* MARK: Searchable Options */
+.searchable-options-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    button {
+        width: 2em;
+    }
+}
+
+.searchable-options-list {
+    padding-top: 1em;
+
+    search,
+    search label {
+        width: 100%;
+    }
+
+    search {
+        background-color: var(--background-light);
+
+        &:focus-within,
+        &:hover {
+            background-color: var(--background-medium);
+        }
+    }
+
+    svg {
+        color: var(--text-dark)
+    }
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: .5em;
+        overflow-y: scroll;
+        mask-image: linear-gradient(white 70%, black 90%);
+        mask-mode: luminance;
+        padding-bottom: 2em;
+    }
+}

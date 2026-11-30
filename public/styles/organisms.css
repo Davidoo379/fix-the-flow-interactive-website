@@ -1,0 +1,84 @@
+/* MARK: Searchable Options */
+.searchable-options {
+    display: grid;
+    grid-template-rows: min-content 0em;
+    background-color: var(--background-dark);
+    border-radius: 1em;
+    margin-top: 2em;
+    position: relative;
+    padding: .7em;
+
+    @media (prefers-reduced-motion: no-preference) {
+        transition: .2s;
+    }
+
+    legend {
+        position: absolute;
+        bottom: 100%;
+        margin: 0;
+    }
+
+    .searchable-options-header {
+        grid-row: 1/2;
+    }
+
+    .searchable-options-list {
+        display: flex;
+        flex-direction: column;
+        grid-row: 2/3;
+
+        ul {
+            height: 10em;
+
+        }
+
+        search {
+            opacity: 0;
+            align-self: end;
+            width: 20%;
+
+            @media (prefers-reduced-motion: no-preference) {
+                transition: 0s;
+            }
+
+        }
+
+        li {
+            opacity: 0;
+            translate: 3em 0em;
+
+            @media (prefers-reduced-motion: no-preference) {
+                transition: 0s;
+            }
+        }
+
+    }
+
+    &.open {
+        grid-template-rows: min-content 15em;
+
+        @media (prefers-reduced-motion: no-preference) {
+            transition: .5s;
+        }
+
+        .searchable-options-list li {
+            opacity: 1;
+            translate: 0em 0em;
+
+            @media (prefers-reduced-motion: no-preference) {
+                transition: .5s calc(sibling-index() * .2s);
+            }
+        }
+
+        .searchable-options-list search {
+            opacity: 1;
+            width: 100%;
+
+            @media (prefers-reduced-motion: no-preference) {
+                transition:
+                    opacity .5s,
+                    width .5s;
+            }
+        }
+    }
+}

@@ -19,7 +19,7 @@ module.exports = function (eleventyConfig) {
     });
 
     return {
-        pathPrefix: "/look-and-feel-corporate-identity/",
+        pathPrefix: "/fix-the-flow-interactive-website/",
 
         dir: {
             input: "src",
