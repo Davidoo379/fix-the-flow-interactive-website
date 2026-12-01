@@ -32,16 +32,11 @@ searchableOptions.forEach((item) => {
         console.log("Search: " + input.value.trim().toLowerCase());
     });
 
-});
-
-if (searchableOptions !== null) {
-    searchableOptions.forEach((item) => {
-        item.addEventListener("command", (event) => {
-            if (event.command === "--toggle") {
-                const button = event.target.querySelector(".searchable-options-header button svg");
-                event.target.classList.toggle("open");
-                button.classList.toggle("flip");
-            }
-        })
+    const header = item.querySelector(".searchable-options-header");
+    header.addEventListener("click", () => {
+        const button = header.querySelector("button svg");
+        item.classList.toggle("open");
+        button.classList.toggle("flip");
     });
-}
+
+});

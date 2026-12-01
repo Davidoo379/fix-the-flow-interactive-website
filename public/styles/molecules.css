@@ -7,6 +7,13 @@
     button {
         width: 2em;
     }
+
+    .searchable-options legend,
+    p {
+        font-size: 1.25em;
+        font-weight: 700;
+        color: var(--text-darkest);
+    }
 }
 
 .searchable-options-list {
@@ -30,6 +37,7 @@
         color: var(--text-dark)
     }
 
+
     ul {
         display: flex;
         flex-direction: column;
@@ -38,5 +46,24 @@
         mask-image: linear-gradient(white 70%, black 90%);
         mask-mode: luminance;
         padding-bottom: 2em;
+        height: 10em;
+    }
+
+    li {
+        position: relative;
+        padding-bottom: .3em;
+
+        &::before {
+            content: "";
+            position: absolute;
+            place-self: center;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: -100%;
+            width: 100%;
+            height: 1px;
+            background: var(--text-medium);
+        }
     }
 }
