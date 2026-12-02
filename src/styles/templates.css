@@ -1,0 +1,236 @@
+/* MARK: Detail Colleague */
+.colleague-detail {
+    @media (min-width: 55em) {
+        display: grid;
+        grid-template-columns: 40% 60%;
+        grid-template-rows: 10% min-content max-content 1fr;
+        margin-inline: 10vw;
+        padding-bottom: 2rem;
+        height: min-content;
+
+        .detail-header {
+            grid-column: 1/-1;
+            grid-row: 1/2;
+        }
+
+        .detail-block-image,
+        .detail-block-quote,
+        .detail-block-combo {
+            grid-column: 1/2;
+            grid-row: 2/4;
+        }
+
+        .info-section {
+            grid-column: 1/2;
+            grid-row: 4/5;
+            margin: 0;
+            padding: 3em;
+            border-radius: 1em 0em 0em 1em;
+        }
+
+        .posts,
+        .biography {
+            background-color: var(--background-light);
+            border-radius: 0em 0em 1em 0em;
+            grid-column: 2/-1;
+            grid-row: 3/5;
+        }
+
+        /* MAKE SURE BIO IS VISIBLE WHEN THERE IS NO TARGET  */
+        &:not(:has(.tab-section:target)) .biography {
+            display: block;
+        }
+
+        .colleague-tabs {
+            display: unset;
+        }
+
+
+        &:has(#biography:target) a[href="#biography"],
+        &:has(#posts:target) a[href="#posts"] {
+            &::before {
+                height: .3em;
+                background: var(--text-dark);
+            }
+        }
+
+    }
+
+    .search-options {
+        position: relative;
+        top: 0;
+    }
+
+    .colleague-tabs {
+        display: none;
+        background-color: var(--background-light);
+        border-radius: 1em 1em 0em 0em;
+        padding-inline: 3em;
+
+        menu {
+            display: flex;
+
+            button {
+                padding: .5em;
+                padding-inline: 1em;
+                --background-color: transparent;
+            }
+        }
+    }
+
+    .detail-header {
+        padding-top: 1rem;
+        display: flex;
+        flex-direction: row;
+        justify-self: center;
+        align-items: center;
+        gap: 1rem;
+
+        h2 {
+            font-size: 1.6rem;
+
+            @media (min-width: 55em) {
+                font-size: 1.8rem;
+                letter-spacing: 10%;
+            }
+        }
+
+        .mutual-button {
+            color: var(--text-lightest);
+            --background-color: var(--background-pink);
+            width: 3em;
+            height: 3em;
+            grid-column: 3/4;
+            grid-row: 1/2;
+        }
+    }
+
+    .detail-block-image,
+    .detail-block-quote,
+    .detail-block-combo {
+        display: grid;
+        height: min-content;
+
+        img {
+            place-self: center
+        }
+
+        blockquote {
+            place-self: center;
+            margin: 1rem;
+            height: max-content;
+            line-clamp: 5;
+        }
+    }
+
+    .detail-block-combo {
+        grid-template-columns: 30% 70%;
+        gap: 1.25em;
+        padding: 1rem;
+
+        img {
+            grid-column: 1/2;
+            grid-row: 1/2;
+        }
+
+        blockquote {
+            grid-column: 2/3;
+            grid-row: 1/2;
+        }
+
+    }
+
+    .detail-block-image {
+        img {
+            aspect-ratio: 1/1;
+            object-position: 100% 20%;
+            padding: 1em;
+        }
+
+        blockquote {
+            display: none;
+        }
+    }
+
+    .detail-block-quote {
+        img {
+            display: none;
+        }
+
+    }
+
+    .colleague-ids {
+        display: flex;
+        background-color: var(--background-medium);
+        border-radius: .5em;
+        padding: .8em;
+        min-width: min-content;
+        max-width: max-content;
+        flex-wrap: wrap;
+        gap: .5em;
+
+        >a {
+            --background-color: transparent;
+            --background-color-hover: transparent;
+        }
+
+    }
+
+    .align-horizontal {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: .5em;
+        padding: .5em;
+    }
+
+    .biography {
+        padding: 3em;
+
+        h3 {
+            padding-bottom: .5em;
+        }
+
+        p,
+        ul {
+            padding-bottom: 1em;
+        }
+    }
+
+    .posts {
+        padding: 3em;
+
+
+        .align-horizontal {
+            white-space: nowrap;
+            overflow-x: scroll;
+
+            button {
+                padding: .5em;
+                --content-color: var(--text-green-dark);
+                --content-color-hover: var(--text-green-dark);
+                --background-color: var(--background-green-light);
+                --background-color-hover: var(--background-green-light);
+
+                &:active {
+                    --background-color: var(--background-green)
+                }
+
+                &.active {
+                    --background-color-hover: var(--background-green)
+                }
+            }
+        }
+
+        .align-right {
+            button {
+                --background-color: transparent;
+                --background-color-hover: transparent;
+                --content-color-hover: var(--content-color);
+                aspect-ratio: 1/1;
+                width: 3em;
+                height: 3em;
+            }
+        }
+    }
+}

@@ -1,0 +1,5 @@
+@keyframes --spinner {
+    to {
+        rotate: 360deg;
+    }
+}

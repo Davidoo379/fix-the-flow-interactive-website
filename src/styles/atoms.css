@@ -2,8 +2,14 @@
     rotate: 0.5turn;
 }
 
+.spinner {
+    animation: --spinner 5s linear infinite;
+}
+
 .hidden {
-    display: none;
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
 }
 
 .visually-hidden:not(:focus):not(:active) {
@@ -14,4 +20,23 @@
     position: absolute;
     white-space: nowrap;
     width: 1px;
+}
+
+.rounded-checkbox {
+    appearance: none;
+    cursor: pointer;
+    width: 2em;
+    height: 2em;
+
+    aspect-ratio: 1/1;
+    border: .25em solid var(--background-dark);
+    border-radius: .25em;
+
+    &:checked {
+        border-radius: .25em;
+        background-image: linear-gradient(var(--background-dark));
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: 70% 70%;
+    }
 }

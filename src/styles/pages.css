@@ -1,0 +1,260 @@
+html {}
+
+body {
+    /* TODO move resmosive here but spread out */
+}
+
+main {
+    margin-block: 5em;
+}
+
+section {
+    margin: 0;
+}
+
+/* MARK: User Profile */
+.profile {
+    margin-top: 6em;
+
+    .sticky-top {
+        position: fixed;
+        top: 5em;
+        padding: 1em;
+        background-color: var(--background-transparent);
+        width: 100%;
+        display: flex;
+        justify-content: end;
+    }
+
+    .about-user {
+        margin-top: 9em;
+    }
+
+    .search-options {
+        position: unset;
+    }
+
+    .tab-section {
+        display: none;
+
+        &:target {
+            display: block;
+        }
+    }
+
+    /* MAKE SURE BIO IS VISIBLE WHEN THERE IS NO TARGET  */
+    &:not(:has(.tab-section:target)) .about-user {
+        display: block;
+    }
+
+    .profile-tabs {
+        position: fixed;
+        bottom: 5.3em;
+        width: 100%;
+        margin: 0;
+
+        menu {
+            margin-block: 1em;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+
+            a {
+                padding: 1em;
+            }
+        }
+
+        background-color: var(--background-light);
+    }
+
+    .network-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(5em, 1fr));
+        margin-inline: 1em;
+        gap: 1em;
+
+        li a {
+            border-radius: 0;
+            padding: 0;
+        }
+
+        figcaption {
+            display: hidden;
+            line-clamp: 1;
+        }
+    }
+
+    .my-network {
+        margin-inline: 1em;
+
+        menu {
+            button {
+                height: 3em;
+                display: flex;
+                align-items: center;
+                gap: .5em;
+
+                --background-color: var(--background-pink-light);
+                --background-color-hover: var(--background-pink);
+                --content-color: var(--text-pink);
+                --content-color-hover: var(--text-darkest);
+            }
+        }
+    }
+}
+
+/* MARK: User Settings */
+.settings {
+    padding: 3em;
+    background-color: var(--background-light);
+    border-radius: 2em 2em 0em 0em;
+    padding-block: 0;
+    overflow: visible;
+    margin-top: 5.5em;
+    height: 83vh;
+    min-height: max-content;
+    margin-bottom: 5.5em;
+
+
+    form {
+        display: grid;
+
+        >fieldset {
+            grid-column: 1/-1;
+            grid-row: 1/-1;
+
+            >fieldset {
+                div {
+                    padding-bottom: 1em;
+                }
+
+
+            }
+
+            &.tab-section {
+                display: none;
+
+                &:target {
+                    display: block;
+                }
+
+            }
+
+            label {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-bottom: .5em;
+                margin-top: 1em;
+            }
+
+            legend {
+                display: none;
+            }
+
+
+            select {
+                width: 100%;
+            }
+
+            &.preferences {
+                label {
+                    flex-direction: column;
+                    justify-content: start;
+                    justify-self: start;
+                    align-items: start;
+                    width: 100%;
+
+                    span {
+                        color: var(--text-dark)
+                    }
+                }
+            }
+
+            &.privacy {
+                label {
+                    flex-direction: column;
+                    align-items: start;
+                    gap: .5em;
+                }
+
+                input:not([type="checkbox"]) {
+                    width: 100%;
+                    padding-block: 1em;
+                }
+
+                .password-field {
+                    width: 100%;
+                    grid-template-columns: 1fr min-content;
+                }
+
+                fieldset {
+                    margin-block: 2em;
+                }
+
+                .toggle-field {
+                    display: grid;
+                    grid-template-columns: 30% 70%;
+                    grid-template-rows: min-content 1fr;
+
+                    label {
+                        grid-column: 2/-1;
+                        grid-row: 1/2;
+                        margin: 0;
+                    }
+
+                    p {
+                        grid-column: 2/-1;
+                        grid-row: 2/-1;
+                    }
+
+                    input {
+                        grid-column: 1/2;
+                        grid-row: 1/-1;
+                        width: 2em;
+                        place-self: center;
+                        margin-bottom: auto;
+                    }
+                }
+            }
+        }
+
+        >button {
+            margin-top: 1em;
+            padding: 1em;
+            --background-color: var(--background-blue);
+        }
+
+        &:not(:has(.tab-section:target)) .account-settings {
+            display: block;
+        }
+
+    }
+
+    nav {
+        margin: 0;
+        padding-bottom: 1em;
+        padding-top: 1em;
+
+        menu {
+            display: flex;
+
+            a {
+                padding: 1em;
+                white-space: nowrap
+            }
+        }
+    }
+
+    /* SHOW ACTIVE TAB BUTTON */
+    &:has(#account-settings:target) a[href="#account-settings"],
+    &:has(#privacy:target) a[href="#privacy"],
+    &:has(#preferences:target) a[href="#preferences"] {
+        &::before {
+            height: .4em;
+            background: var(--text-dark);
+        }
+    }
+
+
+}
