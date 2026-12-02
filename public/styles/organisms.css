@@ -442,6 +442,25 @@ aside {
     }
 }
 
+/* MARK: View Mode cards */
+.view-mode-cards {
+    margin-top: 10em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10em;
+    margin-bottom: 6em;
+    padding: 1em;
+
+    h2,
+    search,
+    .search-options button:nth-of-type(1),
+    .list-header p {
+        display: none;
+    }
+}
+
 /* MARK: List header content page */
 .list-header {
     display: grid;

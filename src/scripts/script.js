@@ -42,7 +42,7 @@ searchableOptions.forEach((item) => {
 });
 
 
-// * MARK: HEADER HAMBURGER MENU
+// MARK: HEADER HAMBURGER MENU
 const menuButton = document.querySelector("body> header>button");
 const menuCloseButton = document.querySelector("body>header>nav>button");
 
@@ -78,7 +78,7 @@ function closeFilter() {
     filter.classList.add("filter-closed");
 }
 
-// * MARK: SIDEBAR EXPAND
+// MARK: SIDEBAR EXPAND
 const expandButton = document.querySelector("body>aside>nav>button");
 
 if (expandButton !== null) {
@@ -90,7 +90,7 @@ function toggleSidebar() {
     body.classList.toggle("expand");
 }
 
-// * MARK: CLEAR FIELDSET EVENTS
+// MARK: CLEAR FIELDSET EVENTS
 const filterFieldset = document.querySelectorAll(".filter-fieldset");
 
 if (filterFieldset !== null) {
@@ -104,5 +104,31 @@ if (filterFieldset !== null) {
             }
         })
     });
+}
+
+// MARK: MATCHING VIEW MODE
+const viewModeCardsButton = document.querySelector("#view-mode-cards");
+const viewModeListButton = document.querySelector("#view-mode-list");
+const cardList = document.querySelector(".card-list");
+
+if (viewModeCardsButton !== null) {
+    viewModeCardsButton.addEventListener("click", ViewModeCards)
+    viewModeListButton.addEventListener("click", ViewModeList)
+}
+
+function ViewModeCards() {
+    cardList.classList.add("view-mode-cards");
+    cardList.classList.remove("card-list");
+
+    viewModeCardsButton.classList.add("active");
+    viewModeListButton.classList.remove("active");
+    console.log("hello");
+}
+function ViewModeList() {
+    cardList.classList.add("card-list");
+    cardList.classList.remove("view-mode-cards");
+
+    viewModeCardsButton.classList.remove("active");
+    viewModeListButton.classList.add("active");
 }
 
