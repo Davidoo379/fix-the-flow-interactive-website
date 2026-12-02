@@ -105,11 +105,10 @@
 
 /* MARK: View mode buttons */
 .view-modes {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr;
+    display: flex;
     justify-content: center;
     align-items: center;
+    gap: .5em;
 
     button {
         padding: 0rem;

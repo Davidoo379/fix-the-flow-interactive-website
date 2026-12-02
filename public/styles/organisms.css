@@ -426,37 +426,66 @@ aside {
 }
 
 /* MARK: card list content pages */
-.card-list {
-    margin-top: 10em;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    margin-top: 10em;
-    margin-bottom: 6em;
-    padding: 1em;
-
-    >h2 {
+.view-mode-list {
+    >section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-top: 10em;
+        margin-bottom: 6em;
         padding: 1em;
-        align-self: start;
+
+        >h2 {
+            padding: 1em;
+            align-self: start;
+        }
     }
 }
 
 /* MARK: View Mode cards */
 .view-mode-cards {
-    margin-top: 10em;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    margin-top: 10em;
-    margin-bottom: 6em;
-    padding: 1em;
+    display: grid;
+    grid-template-columns: 1fr 20%;
+    grid-template-rows: 5em 1fr;
+    margin-top: 5em;
+
+    >section {
+        grid-column: 1/-1;
+        grid-row: 1/-1;
+
+        display: grid;
+        grid-template-columns: 1fr 20%;
+        grid-template-rows: 5em 1fr;
+
+        .list-header {
+            grid-column: 2/-1;
+            grid-row: 1/2;
+            grid-template-columns: unset;
+        }
+
+        >ul {
+            grid-column: 1/-1;
+            grid-row: 2/-1;
+        }
+    }
+
+    .search-options {
+        position: static;
+        grid-column: 1/2;
+        grid-row: 1/2;
+
+        button:nth-of-type(2) {
+            grid-column: 3/-1;
+            place-self: end;
+        }
+    }
 
     h2,
     search,
     .search-options button:nth-of-type(1),
-    .list-header p {
+    .list-header p,
+    .loading {
         display: none;
     }
 }
@@ -498,16 +527,6 @@ aside {
     padding: 1rem;
     background-color: var(--background-medium);
     z-index: 3;
-
-    @media (min-width: 55em) {
-        grid-column: 2/3;
-        grid-row: 1/2;
-        position: static;
-        height: 5.7rem;
-        margin-top: 10em;
-        background-color: unset;
-        padding-inline: 2rem;
-    }
 
     form {
         margin: 0;

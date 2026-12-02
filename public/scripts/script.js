@@ -109,7 +109,7 @@ if (filterFieldset !== null) {
 // MARK: MATCHING VIEW MODE
 const viewModeCardsButton = document.querySelector("#view-mode-cards");
 const viewModeListButton = document.querySelector("#view-mode-list");
-const cardList = document.querySelector(".card-list");
+const cardList = document.querySelector("main");
 
 if (viewModeCardsButton !== null) {
     viewModeCardsButton.addEventListener("click", ViewModeCards)
@@ -118,14 +118,14 @@ if (viewModeCardsButton !== null) {
 
 function ViewModeCards() {
     cardList.classList.add("view-mode-cards");
-    cardList.classList.remove("card-list");
+    cardList.classList.remove("view-mode-list");
 
     viewModeCardsButton.classList.add("active");
     viewModeListButton.classList.remove("active");
     console.log("hello");
 }
 function ViewModeList() {
-    cardList.classList.add("card-list");
+    cardList.classList.add("view-mode-list");
     cardList.classList.remove("view-mode-cards");
 
     viewModeCardsButton.classList.remove("active");
