@@ -22,8 +22,12 @@
     <script src="{{ '/scripts/script.js' | url }}" defer></script>
   </head>
   <body>
-    <header></header>
+    <header>
+      {% include "header.njk" %}
+    </header>
     {{ content | safe }}
-    <aside></aside>
+    <aside>
+      {% include "aside-bar.njk" %}
+    </aside>
   </body>
 </html>

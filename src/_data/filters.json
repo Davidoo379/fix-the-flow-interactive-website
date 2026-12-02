@@ -1,0 +1,84 @@
+[
+    {
+        "name": "hospital-or-research-institute",
+        "title": "Hospital/ Research institute (69)",
+        "tags": [
+            "colleagues"
+        ],
+        "options": [
+            "Admiraal De Ruyter Hospital",
+            "Albert Schweitzer hospital",
+            "Amalia Childrenshospital (Radboudumc)"
+        ]
+    },
+    {
+        "name": "intentions",
+        "title": "Intentions (9)",
+        "tags": [
+            "colleagues"
+        ],
+        "options": [
+            "Actively seeking collaborators for a specific project",
+            "Looking for a research intern"
+        ]
+    },
+    {
+        "name": "mesh-terms",
+        "title": "Mesh-terms",
+        "tags": [
+            "colleagues",
+            "opportunities",
+            "events"
+        ],
+        "options": [
+            "Anatomy",
+            "Analytical",
+            "Diagnostic",
+            "Therapeutic Techniques and Equipment",
+            "Anthropology",
+            "Education",
+            "Sociology",
+            "Social Phenomena"
+        ]
+    },
+    {
+        "name": "research-type",
+        "title": "Research type",
+        "tags": [
+            "colleagues"
+        ],
+        "options": [
+            "Clinical",
+            "Fundamental",
+            "Medical"
+        ]
+    },
+    {
+        "name": "role",
+        "title": "Role (33)",
+        "tags": [
+            "colleagues"
+        ],
+        "options": [
+            "Health Professional",
+            "Public Health & Policy",
+            "Research Roles"
+        ]
+    },
+    {
+        "name": "sub-specialism",
+        "title": "Sub(specialism) (39)",
+        "tags": [
+            "colleagues"
+        ],
+        "options": [
+            "Anesthesioloy",
+            "Bioinformatics",
+            "Cardiology",
+            "Surgery",
+            "Dernatology",
+            "Epidemiology",
+            "Urology"
+        ]
+    }
+]

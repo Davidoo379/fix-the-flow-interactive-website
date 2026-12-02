@@ -22,6 +22,8 @@
     width: 1px;
 }
 
+
+/* TODO change this to hollow checkbox and go into html */
 .rounded-checkbox {
     appearance: none;
     cursor: pointer;

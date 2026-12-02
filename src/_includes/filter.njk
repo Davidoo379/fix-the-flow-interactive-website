@@ -1,0 +1,34 @@
+<fieldset class="filter-fieldset" id="{{ filter.name }}">
+  <legend class="hidden">{{ filter.title }}</legend>
+  <details open>
+    <summary>{{ filter.title }}</summary>
+
+    {%- for option in filter.options -%}
+      <div class="horizontal-checkbox-layout">
+        <label for="{{ option | kebab}}">
+          {{ option }}
+        </label>
+        <input
+          type="checkbox"
+          name="{{ name }}"
+          id="{{ option | kebab}}"
+          class="rounded-checkbox"
+        >
+      </div>
+    {%- endfor -%}
+
+    <button
+      id="clear-fieldset-button"
+      type="button"
+      class="button-underline"
+      commandfor="{{ filter.name }}"
+      command="--clear-fieldset"
+    >
+      Clear filters
+    </button>
+    <button type="button" class="button-raised">
+      {% include "svgs/plus.njk" %}
+      see all options
+    </button>
+  </details>
+</fieldset>

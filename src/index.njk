@@ -3,50 +3,95 @@ title: Pediaconnect
 layout: "base.njk"
 
 ---
-
-<fieldset class="searchable-options" id="searchable-options-1">
-  <legend>Title:</legend>
-  <div class="searchable-options-header">
-    <p>(select a specialism)</p>
-    <button
-      type="button"
-      commandfor="searchable-options-1"
-      command="--toggle"
-    >
-      {% include "svgs/arrow-down.njk" %}
-    </button>
-  </div>
-  <div class="searchable-options-list">
-    <search class="search-field">
-      <label for="search-options">
-        <input
-          type="search"
-          name="search-options"
-          id="search-options"
-          placeholder="Search"
-        >
-      </label>
-      <button
-        class="button-plain"
-        type="search"
-      >
-        {% include "svgs/magnifying-glass.njk" %}
-      </button>
-    </search>
-    <ul>
-      {% for option in specialisms %}
-        <li class="icon-label">
-          <input
-            class="hollow-checkbox"
-            type="radio"
-            name="specialism"
-            id="{{ option | kebab}}"
-            commandfor="searchable-options-1"
-            command="--select"
-          >
-          <label for="{{ option | kebab}}">{{ option }}</label>
+<main>
+  <section class="rainbow-nav divider">
+    <h2>Welcome back Jane!</h2>
+    <nav>
+      <ul>
+        <li>
+          <a class="colleagues button-raised" href="{{'/colleagues' | url}}"
+          >Find colleagues</a>
         </li>
-      {% endfor %}
+        <li>
+          <a
+            class="opportunities button-raised"
+            href="{{'/opportunities' | url}}"
+          >Browse Opportunities</a>
+        </li>
+        <li>
+          <a
+            class="events-and-conventions button-raised"
+            href="{{'/events' | url}}"
+          >Events & conventions</a>
+        </li>
+      </ul>
+    </nav>
+  </section>
+  <section class="recommended divider">
+    <h2>Recommended for you</h2>
+    <p>Projects, questions and colleagues selected based on your preferences</p>
+    <div class="section-header">
+      <form action="/">
+        <label class="hidden" for="recommended-filter">Recommend filter</label>
+        <select name="recommended-filter" id="recommended-filter">
+          <option default value="show-all-content">Show all content</option>
+          <option value="colleagues">Colleagues</option>
+          <option value="opportunities">Opportunities</option>
+          <option value="open-questions">Open questions</option>
+          <option value="events">Events</option>
+        </select>
+      </form>
+      <button class="refresh button-plain" popovertarget="refresh-popover-menu">
+        <span>Refresh</span>
+        {% include "svgs/arrow-spiral.njk" %}
+      </button>
+    </div>
+    <div class="popup" popover id="refresh-popover-menu">
+      <a href="#">Refresh the suggestion</a>
+      <a href="{{ '/user/settings/#preferences' | url }}"
+      >Change your preferences</a>
+    </div>
+    <ul class="horizontal-carousel">
+      {% set listName = "recommended" %}
+      {%- for card in collections.recommended -%}
+        <li>
+          {% set layout = card.data.layoutCard or "default" %}
+          {% include "cards/" + layout + ".njk" %}
+        </li>
+      {%- endfor -%}
     </ul>
-  </div>
-</fieldset>
+    <div class="swipe-tip">
+      {% include "svgs/hand-swipe.njk" %}
+      <p>Swipe left to see more recommendations</p>
+    </div>
+  </section>
+  <section class="bookmarked">
+    <h2>Your booked marked content</h2>
+    <div class="section-header">
+      <form action="/">
+        <label class="hidden" for="bookmark-filter">Bookmark filter</label>
+        <select name="bookmark-filter" id="bookmark-filter">
+          <option default value="show-all-content">Show all content</option>
+          <option value="colleagues">Colleagues</option>
+          <option value="opportunities">Opportunities</option>
+          <option value="open-questions">Open questions</option>
+          <option value="events">Events</option>
+        </select>
+      </form>
+      {% include "search.njk" %}
+    </div>
+    <ul class="horizontal-carousel">
+      {% set listName = "bookmarked" %}
+      {%- for card in collections.bookmarked -%}
+        <li>
+          {% set layout = card.data.layoutCard or "default" %}
+          {% include "cards/" + layout + ".njk" %}
+        </li>
+      {%- endfor -%}
+    </ul>
+    <div class="swipe-tip">
+      {% include "svgs/hand-swipe.njk" %}
+      <p>Swipe left to see more recommendations</p>
+    </div>
+  </section>
+</main>

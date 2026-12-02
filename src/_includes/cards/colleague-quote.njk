@@ -1,0 +1,34 @@
+<article class="card-layout-colleague-quote">
+  <a class="card-link" href="{{ card.url | url }}">Open Card</a>
+  <blockquote class="{{ card.data.colorPreference }}">
+    {{ card.data.quote }}
+  </blockquote>
+  {% include "cards/card-buttons.njk" %}
+  <h3>{{ card.data.name }}</h3>
+  <p class="role">{{ card.data.role }}</p>
+  <div class="horizontal-scroll subSpecialism">
+    <p>
+      {% include "svgs/plus-thick.njk" %}
+      <span>{{ card.data.specialism }} {{ card.data.subSpecialism }}</span>
+    </p>
+  </div>
+  <div class="horizontal-scroll institute">
+    <p>
+      {% include "svgs/hospital.njk" %}
+      <span>{{ card.data.institute }}</span>
+    </p>
+  </div>
+  <ul class="mesh-terms">
+    <li>{{ card.data.intentions[0] }}</li>
+    {% if card.data.intention | length > 1 %}
+      <li>+{{ card.data.intentions | length -1 }}</li>
+    {% endif %}
+  </ul>
+  <footer class="cardTags">
+    <ul class="cardTags">
+      {%- for cardTab in card.data.cardTabs -%}
+        <li class="{{ cardTab | kebab}}">{{ cardTab }}</li>
+      {%- endfor -%}
+    </ul>
+  </footer>
+</article>

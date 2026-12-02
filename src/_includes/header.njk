@@ -1,0 +1,32 @@
+<a title="Logo home page" href="{{'/' | url}}">
+  {% include 'svgs/logo.njk' %}
+  <span>PediaConnect</span>
+</a>
+<h1>{{ title }}</h1>
+<button class="button-plain">
+  <span>menu</span>
+  {% include 'svgs/hamburger.njk' %}
+</button>
+<nav>
+  <button class="button-plain">
+    <span>Close</span>
+    {% include 'svgs/x.njk' %}
+  </button>
+  <a class="opportunities button-plain" href="{{'/opportunities' | url}}">
+    <span>Opportunities</span>
+    {% include 'svgs/airhorn.njk' %}
+  </a>
+
+  <a
+    class="events-and-conventions button-plain"
+    href="{{'/events' | url}}"
+  >
+    <span>Events & conventions</span>
+    {% include 'svgs/calendar.njk' %}
+  </a>
+
+  <a class="colleagues button-plain" href="{{'/colleagues' | url}}">
+    <span>Colleagues</span>
+    {% include 'svgs/group.njk' %}
+  </a>
+</nav>

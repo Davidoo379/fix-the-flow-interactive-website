@@ -1,0 +1,57 @@
+---
+title: Opportunities
+layout: "base.njk"
+
+---
+<main>
+  {% include "content-search-options.njk" %}
+  <aside class="filters filter-closed" id="filter-menu">
+    <div class="align-horizontal">
+      <button class="button-plain" id="filter-menu-close">
+        {% include "svgs/x.njk" %}
+      </button>
+      {% include "search.njk" %}
+      <button class="button-raised" onclick="alert = 'Implementation missing'">
+        {% include "svgs/backwards-clock.njk" %}
+        History
+      </button>
+    </div>
+    <form id="{{ name }}" action="http://httpbin.org/post">
+      {%- for filter in filters -%}
+        {% if "opportunities" in filter.tags %}
+          {% include "filter.njk" %}
+        {% endif %}
+      {%- endfor -%}
+    </form>
+    <button class="button-raised result" onclick="submitColleaguesFilters()">
+      show results
+    </button>
+  </aside>
+  <section class="card-list">
+    <div class="list-header">
+      <h2>
+        A collection of potential research partners
+      </h2>
+      <p>
+        Browse all active research projects, open questions, internships and
+        collaboration opportunities. Use filters to refine your search.
+      </p>
+    </div>
+
+    <h2>367 opportunities</h2>
+    <ul>
+      {%- for card in collections.opportunity -%}
+        <li>
+          {% set layout = card.data.layoutCard or "default" %}
+          {% include "cards/" + layout + ".njk" %}
+        </li>
+      {%- endfor -%}
+    </ul>
+    <div class="loading">
+      <p>Loading more opportunities</p>
+      <div class="spinner">
+        {% include "svgs/logo.njk" %}
+      </div>
+    </div>
+  </section>
+</main>
