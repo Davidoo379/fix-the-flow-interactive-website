@@ -60,7 +60,7 @@ function closeMenu() {
     const navMenu = document.querySelector("header > nav");
     navMenu.classList.remove("open-nav-menu");
 }
-// * MARK: FILTER MENU
+//  MARK: FILTER MENU
 const filterButton = document.querySelector("#filter-menu-open");
 const filterCloseButton = document.querySelector("#filter-menu-close");
 const filter = document.querySelector("#filter-menu");
