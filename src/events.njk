@@ -28,7 +28,7 @@ layout: "base.njk"
     </button>
   </aside>
   <section>
-    <div class="list-header">
+    <div class="list-header blue">
       <h2>
         A collection of events you potentinaly want to attend
       </h2>
@@ -48,10 +48,11 @@ layout: "base.njk"
         </button>
       </menu>
     </div>
-    <ul>
+    <h2>367 events</h2>
+    <ul class="wide-list">
       {% for time in times %}
         <li>
-          <p class="date-header">{{ time }}</p>
+          <p class="date-header">{{ time | dayDate }}</p>
           {%- for card in collections.event -%}
             {% if time == card.data.time.date %}
               {% set layout = card.data.layoutCard or "default" %}
