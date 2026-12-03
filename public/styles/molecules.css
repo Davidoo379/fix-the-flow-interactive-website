@@ -147,3 +147,29 @@
     justify-content: end;
     height: min-content;
 }
+
+/* MARK: Attendees */
+.attendees {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+
+    .image-stack {
+        margin: 0;
+
+        li {
+            align-self: center;
+
+            img {
+                height: 4em;
+                width: 4em;
+            }
+
+            button {
+                --background-color: var(--background-dark);
+                text-wrap: nowrap;
+                translate: .5em 0em;
+            }
+        }
+    }
+}

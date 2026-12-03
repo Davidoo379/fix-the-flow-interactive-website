@@ -23,7 +23,44 @@
   </p>
   <p class="organizer">Organizer: {{ card.data.organizer }}</p>
   <h3 class="title">{{ card.data.cardTabs }}: {{ card.data.title }}</h3>
-  <p class="attendees">{{ card.data.attendees }} colleagues plan to attend</p>
+  <div class="attendees">
+    <p>Attendees({{ card.data.attendees }})</p>
+    <ul class="image-stack">
+      <li>
+        <img
+          class="image-circle"
+          src="{{ 'assets/images/ahmed-abdirahman-ali.png' | url }}"
+          alt="Ahmed Abdirahman Ali"
+        >
+      </li>
+      <li>
+        <img
+          class="image-circle"
+          src="{{ 'assets/images/ananya-roa.png' | url }}"
+          alt="Ananya Roa"
+        >
+      </li>
+      <li>
+        <img
+          class="image-circle"
+          src="{{ 'assets/images/anthony-martina.png' | url }}"
+          alt="Anthony Martina"
+        >
+      </li>
+      <li>
+        <img
+          class="image-circle"
+          src="{{ 'assets/images/noor-becker.png' | url }}"
+          alt="Noor Becker"
+        >
+      </li>
+      <li>
+        <button>
+          See all
+        </button>
+      </li>
+    </ul>
+  </div>
 
   <footer class="cardTags">
     <ul class="cardTags">
