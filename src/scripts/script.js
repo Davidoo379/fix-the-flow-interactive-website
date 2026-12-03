@@ -78,18 +78,6 @@ function closeFilter() {
     filter.classList.add("filter-closed");
 }
 
-// MARK: SIDEBAR EXPAND
-const expandButton = document.querySelector("body>aside>nav>button");
-
-if (expandButton !== null) {
-    expandButton.addEventListener("click", toggleSidebar);
-}
-
-function toggleSidebar() {
-    const body = document.querySelector("body");
-    body.classList.toggle("expand");
-}
-
 // MARK: CLEAR FIELDSET EVENTS
 const filterFieldset = document.querySelectorAll(".filter-fieldset");
 

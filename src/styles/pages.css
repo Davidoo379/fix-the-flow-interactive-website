@@ -1,11 +1,27 @@
 html {}
 
 body {
-    /* TODO move resmosive here but spread out */
+    @media (min-width: 55em) {
+        display: grid;
+        grid-template-columns: 10.5em 1fr;
+        grid-template-rows: 50vh 50vh;
+
+        @media (prefers-reduced-motion: no-preference) {
+            transition: grid-template-columns .1s;
+        }
+    }
 }
 
 main {
     margin-block: 5em;
+
+    @media (min-width: 55em) {
+        grid-column: 2/3;
+        grid-row: 1/-1;
+        overflow-y: scroll;
+        overscroll-behavior: contain;
+        margin-block: 0;
+    }
 }
 
 section {
