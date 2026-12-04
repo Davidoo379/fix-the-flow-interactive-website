@@ -18,6 +18,12 @@
         color: var(--text-darkest);
     }
 
+    .hollow-checkbox {
+        border-color: var(--background-darker);
+
+        &:checked {}
+    }
+
     .searchable-options-header {
         grid-row: 1/2;
     }
