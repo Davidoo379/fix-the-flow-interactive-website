@@ -33,7 +33,7 @@ options-list: "sub-specialism"
       </button>
     </search>
     <ul>
-      {% for group in filters.filters %}
+      {% for group in filters %}
         {% if group.name == options-list %}
           {% for option in group.options %}
             <li class="icon-label">

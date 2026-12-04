@@ -142,22 +142,8 @@ colorPreference: "pink"
             autocomplete="{{ name }}"
           >
         </label>
-        <label>
-          <span>Specialism:</span>
-          <select name="specialism">
-            <option value="{{ specialism | kebab}}">
-              {{ specialism }}
-            </option>
-            <option value="anesthesiology">Anesthesiology</option>
-            <option value="bioinformatics">Bioinformatics</option>
-            <option value="cardiology">Cardiology</option>
-            <option value="surgery">Surgery</option>
-            <option value="dermatology">Dermatology</option>
-            <option value="epidemiology">Epidemiology</option>
-            <option value="pharmacology">Pharmacology</option>
-            <option value="urology">Urology</option>
-          </select>
-        </label>
+        {% set options-list = "sub-specialism" %}
+        {% include "searchable-options.njk" %}
         <label class="divider">
           <span>(sub-Specialism):</span>
           <input
