@@ -110,7 +110,6 @@ function ViewModeCards() {
 
     viewModeCardsButton.classList.add("active");
     viewModeListButton.classList.remove("active");
-    console.log("hello");
 }
 function ViewModeList() {
     cardList.classList.add("view-mode-list");
@@ -119,4 +118,43 @@ function ViewModeList() {
     viewModeCardsButton.classList.remove("active");
     viewModeListButton.classList.add("active");
 }
+
+// MARK: CARD SWIPING
+const cardsContainer = document.querySelector("main section>ul")
+const cards = cardsContainer.querySelectorAll("&>li");
+let current = 1;
+
+cards.forEach(card => {
+    card.addEventListener("click", () => {
+        card.classList.toggle("card-flip");
+        console.log("test");
+    })
+})
+
+function setCardOrder() {
+    cards.forEach((card, i) => {
+        card.classList.remove("left", "middle", "right");
+
+        if (i === current) card.classList.add("middle");
+        else if (i === current - 1) card.classList.add("right");
+        else if (i === current + 1) card.classList.add("left");
+    });
+}
+
+function turnLeft() {
+    if (current > 0) {
+        current--;
+        setCardOrder();
+    }
+}
+
+function turnRight() {
+    if (current < cards.length - 1) {
+        current++;
+        setCardOrder();
+    }
+}
+
+setCardOrder();
+
 

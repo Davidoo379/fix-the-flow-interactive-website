@@ -641,7 +641,7 @@ header {
 /* MARK: View Mode cards */
 .view-mode-cards {
     display: grid;
-    grid-template-columns: 1fr 20%;
+    grid-template-columns: 1fr 30%;
     grid-template-rows: 5em 1fr;
     margin-top: 5em;
 
@@ -650,8 +650,10 @@ header {
         grid-row: 1/-1;
 
         display: grid;
-        grid-template-columns: 1fr 20%;
+        grid-template-columns: 1fr 30%;
         grid-template-rows: 5em 1fr;
+
+        margin-inline: 1em;
 
         .list-header {
             grid-column: 2/-1;
@@ -662,6 +664,207 @@ header {
         >ul {
             grid-column: 1/-1;
             grid-row: 2/-1;
+            display: grid;
+            place-items: center;
+            overflow: clip;
+
+            /* MARK: CARD restyling for matching tool */
+            >li {
+                grid-column: 1/-1;
+                grid-row: 1/-1;
+                height: 65vh;
+                width: 90%;
+                max-width: 27em;
+                transform-origin: 50% 300%;
+                backface-visibility: visible;
+
+                &.card-flip {
+                    animation-name: --card-flip;
+                    animation-duration: 0.3s;
+                    animation-fill-mode: forwards;
+
+                    /* article {
+                        grid-template-columns: 1fr;
+                        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 5em;
+
+                        menu {
+                            transform: rotateY(-180deg);
+                        }
+
+                        h3 {
+                            display: block;
+                        }
+                    } */
+                }
+
+                rotate: -90deg;
+
+                @media (prefers-reduced-motion: no-preference) {
+                    transition:
+                        rotate .2s,
+                        transform .5s;
+                }
+
+                &.middle {
+                    rotate: 0deg;
+                }
+
+                &.left {
+                    rotate: -45deg;
+                }
+
+                &.right {
+                    rotate: 45deg;
+                }
+
+                article {
+                    height: 100%;
+                    width: 100%;
+                    margin-top: 0em;
+                    padding: 0;
+
+                    grid-template-columns: 50% 50%;
+                    grid-template-rows: 1fr 3em 3em 5em;
+                    gap: 0;
+
+                    &.green {
+                        background-color: var(--background-green-light);
+
+                        p,
+                        li {
+                            color: var(--text-green);
+                        }
+
+                        li {
+                            border-color: var(--text-green);
+                            ;
+                        }
+                    }
+
+                    &.pink {
+                        background-color: var(--background-pink-light);
+
+                        p,
+                        li {
+                            color: var(--text-pink);
+                        }
+
+                        li {
+                            border-color: var(--text-pink);
+                            ;
+                        }
+                    }
+
+                    &.blue {
+                        background-color: var(--background-blue-light);
+
+                        p,
+                        li {
+                            color: var(--text-blue);
+                        }
+
+                        li {
+                            border-color: var(--text-blue);
+                            ;
+                        }
+                    }
+
+                    .card-link {
+                        display: none;
+                    }
+
+                    menu {
+                        display: flex;
+                        flex-direction: row;
+                        align-items: center;
+                        justify-content: center;
+                        margin: 0;
+                        border-radius: 0 0 1em 1em;
+                        gap: 1em;
+                        grid-column: 1/-1;
+                        grid-row: 4/-1;
+                        background-color: var(--background-light);
+
+                        button {
+                            --background-color: var(--background-medium);
+                        }
+                    }
+
+                    footer,
+                    .card-buttons {
+                        display: none;
+                    }
+
+
+                    img {
+                        grid-column: 1/-1;
+                        grid-row: 1/4;
+                        width: 100%;
+                        height: 100%;
+                        border-radius: 1em 1em 0em 0em;
+                        object-position: 0px 0%;
+                        mask-image: linear-gradient(white 70%, black 90%);
+                        mask-mode: luminance;
+                    }
+
+                    blockquote {
+                        grid-column: 1/-1;
+                        grid-row: 1/4;
+                        width: 100%;
+                        height: 100%;
+                        border-radius: 1em 1em 0em 0em;
+                        display: flex;
+                        align-items: center;
+                        font-size: 1.5em;
+                        max-width: 90%;
+                    }
+
+                    .institute,
+                    .subSpecialism,
+                    .mesh-terms {
+                        z-index: 1;
+                    }
+
+                    .institute,
+                    h3 {
+                        display: none;
+                    }
+
+                    .mesh-terms {
+                        grid-column: 1/-1;
+                        grid-row: 2/3;
+                        justify-content: center;
+
+                        li {
+                            background-color: var(--background-light);
+                        }
+                    }
+
+                    .role {
+                        grid-column: 1/2;
+                        grid-row: 3/4;
+                        place-self: center;
+                    }
+
+                    .subSpecialism {
+                        grid-column: 2/3;
+                        grid-row: 3/4;
+                        place-self: center;
+                    }
+
+
+                    &.card-layout-colleague-combo,
+                    &.card-layout-colleague-quote {
+                        img {
+                            display: none;
+                        }
+
+                    }
+
+                }
+
+            }
+
         }
     }
 
@@ -669,11 +872,17 @@ header {
         position: static;
         grid-column: 1/2;
         grid-row: 1/2;
+        padding-right: 0;
 
         button:nth-of-type(2) {
             grid-column: 3/-1;
             place-self: end;
         }
+    }
+
+    .view-modes {
+        justify-content: start;
+        padding-left: 1em;
     }
 
     h2,
@@ -758,8 +967,7 @@ header {
     display: flex;
     flex-direction: column;
     position: fixed;
-    top: 0;
-    right: 0;
+    inset: 0 0 0 0;
     z-index: 6;
     transition: 0.5s;
     background-color: var(--background-medium);
@@ -767,6 +975,11 @@ header {
     overflow-y: scroll;
     font-size: 1.2em;
     box-shadow: 0px 0px 1em var(--background-dark);
+
+    &.filter-closed {
+        transition: 0.1s;
+        inset: 0 -100% 0 100%;
+    }
 
     search form {
         align-items: center;
@@ -787,11 +1000,6 @@ header {
 
     summary {
         padding-bottom: 1em;
-    }
-
-    .rounded-checkbox {
-        width: 1.5em;
-        height: 1.5em;
     }
 
     details::details-content {
@@ -826,11 +1034,6 @@ header {
         --background-color: var(--background-blue);
     }
 
-
-    &.filter-closed {
-        transition: 0.1s;
-        right: -100%;
-    }
 }
 
 /* MARK: Popover list */
@@ -948,8 +1151,18 @@ header {
 article {
     max-width: unset;
 
+    &.green,
+    &.pink,
+    &.blue {
+        background-color: var(--background-light);
+    }
+
     h3 {
         max-width: 20em;
+    }
+
+    >menu {
+        display: none;
     }
 
     .institute,

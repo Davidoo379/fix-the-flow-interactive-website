@@ -1,4 +1,4 @@
-<article class="card-layout-colleague-image">
+<article class="card-layout-colleague-image {{ card.data.colorPreference }}">
   <a class="card-link" href="{{ card.url | url }}">Open Card</a>
   <img
     class="image-pill-vertical-wide"
@@ -8,18 +8,16 @@
   {% include "cards/card-buttons.njk" %}
   <h3>{{ card.data.name }}</h3>
   <p class="role">{{ card.data.role }}</p>
-  <div class="horizontal-scroll subSpecialism">
-    <p>
-      {% include "svgs/plus-thick.njk" %}
-      <span>{{ card.data.specialism }} {{ card.data.subSpecialism }}</span>
-    </p>
-  </div>
-  <div class="horizontal-scroll institute">
-    <p>
-      {% include "svgs/hospital.njk" %}
-      <span>{{ card.data.institute }}</span>
-    </p>
-  </div>
+  <p class="subSpecialism">
+    {% include "svgs/plus-thick.njk" %}
+    <span>{{ card.data.specialism }} {{ card.data.subSpecialism }}</span>
+  </p>
+
+  <p class="institute">
+    {% include "svgs/hospital.njk" %}
+    <span>{{ card.data.institute }}</span>
+  </p>
+
   <ul class="mesh-terms">
     <li>{{ card.data.intentions[0] }}</li>
     {% if card.data.intention | length > 1 %}
@@ -33,4 +31,29 @@
       {%- endfor -%}
     </ul>
   </footer>
+  <menu>
+    <li>
+      <button
+        class="button-raised"
+        title="previous colleague card"
+        onclick="turnLeft()"
+      >
+        {% include "svgs/arrow-right.njk" %}
+      </button>
+    </li>
+    <li>
+      <button class="button-raised" title="show interest">
+        {% include "svgs/hand-shake.njk" %}
+      </button>
+    </li>
+    <li>
+      <button
+        class="button-raised"
+        title="next colleague card"
+        onclick="turnRight()"
+      >
+        {% include "svgs/arrow-left.njk" %}
+      </button>
+    </li>
+  </menu>
 </article>
