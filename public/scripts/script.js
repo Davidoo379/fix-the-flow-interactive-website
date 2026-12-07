@@ -29,6 +29,7 @@ searchableOptions.forEach((item) => {
                 if (checkbox.id.includes(input.value.trim().toLowerCase())) {
                     option.classList.remove("hidden");
                 } else {
+                    console.log(option)
                     option.classList.add("hidden");
                 }
             } else {
