@@ -1,21 +1,27 @@
 // MARK: TOGGLE SEARCHABLE FIELDSETS
+// Select all searchable options on the document
 const searchableOptions = document.querySelectorAll(".searchable-options");
 
 searchableOptions.forEach((item) => {
+    // Select all the options and the selected label
     const options = item.querySelectorAll(".searchable-options-list ul li");
     const selected = item.querySelector(".searchable-options-header p");
 
     options.forEach((li) => {
+        // Select the input and the label of the option
         const input = li.querySelector("input");
         const label = li.querySelector("label");
 
+        // Set the text in the selected element to chosen option
         input.addEventListener("change", () => {
             selected.textContent = label.textContent;
         });
     });
 
+    // Select the search text input field
     const input = item.querySelector(".searchable-options-list search input")
 
+    // Hide the options that doesnt match what is typed in the text field
     input.addEventListener("input", () => {
         options.forEach((option) => {
             const checkbox = option.querySelector("input");
@@ -32,7 +38,9 @@ searchableOptions.forEach((item) => {
         console.log("Search: " + input.value.trim().toLowerCase());
     });
 
+    // Select the selectible area of the searchable option
     const header = item.querySelector(".searchable-options-header");
+    // Open the options and flip the arrow on the button when clicked
     header.addEventListener("click", () => {
         const button = header.querySelector("button svg");
         item.classList.toggle("open");
