@@ -1,4 +1,7 @@
-<article class="card-layout-colleague-quote {{ card.data.colorPreference }}">
+<article
+  draggable="true"
+  class="card-layout-colleague-quote {{ card.data.colorPreference }}"
+>
   <a class="card-link" href="{{ card.url | url }}">Open Card</a>
   <blockquote class="{{ card.data.colorPreference }}">
     {{ card.data.quote }}

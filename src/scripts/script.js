@@ -166,4 +166,60 @@ function turnRight() {
 
 setCardOrder();
 
+// MARK: DRAG AND DROP CARDS
+const cardArticles = document.querySelectorAll("article");
+const bookmarkField = document.querySelector("#bookmark-bucket");
+let currentArticle;
+let isDragging = false;
+
+// listen to drag start event 
+cardArticles.forEach((article, i) => {
+    article.addEventListener("dragstart", (event) => {
+        article.classList.add("free");
+        bookmarkField.classList.remove("hidden");
+        article.style.setProperty('--x', event.screenX);
+        article.style.setProperty('--y', event.screenY);
+        currentArticle = article;
+    });
+    article.addEventListener("drag", (event) => {
+        event.preventDefault();
+        if (!event.screenX == 0 || !event.screenY == 0) {
+            const rect = article.getBoundingClientRect();
+            article.style.setProperty('--x', event.clientX - rect.width / 2);
+            article.style.setProperty('--y', event.clientY - rect.height / 2);
+        }
+    });
+    article.addEventListener("dragend", (event) => {
+        event.preventDefault();
+        article.classList.remove("free");
+        bookmarkField.classList.add("hidden");
+        bookmarkField.classList.remove("hover");
+        currentArticle.classList.remove("compact");
+    });
+});
+
+bookmarkField.addEventListener("dragover", (event) => {
+    event.preventDefault();
+    bookmarkField.classList.add("hover");
+    currentArticle.classList.add("compact");
+});
+bookmarkField.addEventListener("dragleave", () => {
+    bookmarkField.classList.remove("hover");
+    currentArticle.classList.remove("compact");
+});
+bookmarkField.addEventListener("drop", (event) => {
+    event.preventDefault();
+    currentArticle.querySelector(".bookmark svg:nth-of-type(1)").classList.add("hidden");
+    currentArticle.querySelector(".bookmark svg:nth-of-type(2)").classList.remove("hidden");
+});
+
+// Bookmarking
+const bookmarkButtons = document.querySelector(".bookmark");
+cardArticles.forEach((button, i) => {
+    button.addEventListener("click", () => {
+        button.querySelector("svg:nth-of-type(1)").classList.toggle("hidden");
+        button.querySelector("svg:nth-of-type(2)").classList.toggle("hidden");
+    })
+});
+
 

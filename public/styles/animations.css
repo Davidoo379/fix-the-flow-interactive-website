@@ -17,3 +17,37 @@
         transform: rotateY(180deg);
     }
 }
+
+@keyframes --swing {
+    0% {
+        transform-origin: 50% 0%;
+        rotate: 0deg;
+        scale: 2;
+    }
+
+    25% {
+        transform-origin: 50% 0%;
+        rotate: 45deg;
+    }
+
+    50% {
+        transform-origin: 50% 0%;
+        rotate: -25deg;
+    }
+
+    75% {
+        transform-origin: 50% 0%;
+        rotate: 10deg;
+    }
+
+    90% {
+        transform-origin: 50% 0%;
+        rotate: -5deg;
+        scale: 1;
+    }
+
+    100% {
+        transform-origin: 50% 0%;
+        rotate: 0deg;
+    }
+}

@@ -1166,6 +1166,7 @@ header {
 /* MARK: Cards */
 article {
     max-width: unset;
+    user-select: none;
 
     &.green,
     &.pink,
@@ -1197,6 +1198,31 @@ article {
             svg {
                 min-width: 1.5em;
             }
+        }
+    }
+
+    &.free {
+        position: absolute;
+        --x: 0;
+        --y: 0;
+        top: calc(var(--y) * 1px);
+        left: calc(var(--x) * 1px);
+        box-shadow: 0em 0em 1em var(--background-darkest);
+        z-index: 10;
+        width: 23em;
+        height: 18em;
+        pointer-events: none;
+        transform-origin: center;
+
+        &.compact {
+            transform: translate(-50%, -50%) scale(0.3);
+        }
+    }
+
+    .bookmark {
+        svg:nth-of-type(2):not(.hidden) {
+            animation-name: --swing;
+            animation-duration: 1s;
         }
     }
 
