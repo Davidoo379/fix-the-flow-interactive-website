@@ -997,6 +997,7 @@ header {
 
     &.filter-closed {
         transition: 0.1s;
+        inset: 0 -100% 0 100%;
 
         @media (min-width: 55em) {
             inset: 0 -20% 0 100%;

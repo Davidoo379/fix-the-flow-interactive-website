@@ -7,7 +7,9 @@
   {% include "cards/card-buttons.njk" %}
   <h3>{{ card.data.title }}</h3>
   <p class="publish-date">
-    Publish date: {{ card.data.publishDate | dayDate }}
+    <time datetime="{{ card.data.publishDate }}">
+      Publish date: {{ card.data.publishDate | dayDate }}
+    </time>
   </p>
   <ul class="mesh-terms">
     <li>{{ card.data.meshTerms[0] }}</li>
