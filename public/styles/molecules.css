@@ -195,6 +195,12 @@
         pointer-events: none;
     }
 
+    svg {
+        width: 3em;
+        height: 3em;
+        pointer-events: none;
+    }
+
 
     &.hover {
         padding: 0em 0em 1em 1em;
@@ -202,12 +208,6 @@
         div {
             background-color: var(--background-pink);
         }
-    }
-
-    svg {
-        width: 3em;
-        height: 3em;
-        pointer-events: none;
     }
 
 }
