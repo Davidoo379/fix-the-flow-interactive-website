@@ -40,6 +40,10 @@ section {
         width: 100%;
         display: flex;
         justify-content: end;
+
+        @media (min-width: 55em) {
+            justify-content: start;
+        }
     }
 
     .about-user {
@@ -65,15 +69,24 @@ section {
 
     .profile-tabs {
         position: fixed;
-        bottom: 5.3em;
+        bottom: 5em;
         width: 100%;
         margin: 0;
+
+        @media (min-width: 55em) {
+            bottom: 0em;
+        }
 
         menu {
             margin-block: 1em;
             display: flex;
             flex-direction: row;
             justify-content: center;
+
+            @media (min-width: 55em) {
+                margin-left: 5em;
+                justify-content: start;
+            }
 
             a {
                 padding: 1em;
