@@ -133,20 +133,42 @@ const cardsContainer = document.querySelector("main section>ul")
 const cards = cardsContainer.querySelectorAll("&>li");
 let current = 1;
 
-cards.forEach(card => {
-    card.addEventListener("click", () => {
-        card.classList.toggle("card-flip");
-        console.log("test");
-    })
-})
+// wheel events
+cardsContainer.addEventListener("wheel", (event) => {
+    if (event.deltaY > 0 || event.deltaX > 0) {
+        turnLeft();
+    } else if (event.deltaY < 0 || event.deltaX < 0) {
+        turnRight();
+    }
+});
+// touch events
+let startX = 0;
+const threshold = 50;
+cardsContainer.addEventListener('touchstart', (event) => {
+    startX = event.changedTouches[0].screenX;
+});
 
+cardsContainer.addEventListener('touchend', (event) => {
+    const diff = event.changedTouches[0].screenX - startX;
+    if (Math.abs(diff) < threshold) return;
+    if (diff > 0) {
+        console.log('swipe right');
+        turnLeft();
+    }
+    else {
+        turnRight();
+    }
+});
+
+// turn of default prefious page behaviour
+cardsContainer.addEventListener('touchmove', (event) => {
+    event.preventDefault();
+}, { passive: false });
+
+const angleGap = 20;
 function setCardOrder() {
     cards.forEach((card, i) => {
-        card.classList.remove("left", "middle", "right");
-
-        if (i === current) card.classList.add("middle");
-        else if (i === current - 1) card.classList.add("right");
-        else if (i === current + 1) card.classList.add("left");
+        card.style.setProperty("--angle", `${(i - current) * angleGap}deg`);
     });
 }
 

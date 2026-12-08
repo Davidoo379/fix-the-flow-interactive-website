@@ -236,8 +236,6 @@ header {
     z-index: 4;
     margin: 0;
     place-content: center;
-    overflow: auto;
-    overscroll-behavior: contain;
 
     @media (min-width: 55em) {
         grid-column: 1/2;
@@ -249,6 +247,8 @@ header {
         height: 100%;
         transition: 0s;
         padding-bottom: 0;
+        overflow: auto;
+        overscroll-behavior: contain;
     }
 
     &>* {
@@ -419,8 +419,6 @@ header {
     height: 5em;
     width: 100%;
     z-index: 2;
-    overflow: auto;
-    overscroll-behavior: contain;
 
     @media (min-width: 55em) {
         grid-column: 1/2;
@@ -431,6 +429,8 @@ header {
         outline: unset;
         padding-inline: 1em;
         padding-top: 1em;
+        overflow: auto;
+        overscroll-behavior: contain;
     }
 
     nav {
@@ -662,7 +662,7 @@ header {
 /* MARK: View Mode cards */
 .view-mode-cards {
     display: grid;
-    grid-template-columns: 1fr 30%;
+    grid-template-columns: 1fr 50%;
     grid-template-rows: 5em 1fr;
     margin-top: 5em;
 
@@ -671,7 +671,7 @@ header {
         grid-row: 1/-1;
 
         display: grid;
-        grid-template-columns: 1fr 30%;
+        grid-template-columns: 1fr 50%;
         grid-template-rows: 5em 1fr;
 
         margin-inline: 1em;
@@ -688,54 +688,23 @@ header {
             display: grid;
             place-items: center;
             overflow: clip;
+            padding: .5em;
 
-            /* MARK: CARD restyling for matching tool */
+            /* MARK: restyling for matching tool */
             >li {
                 grid-column: 1/-1;
                 grid-row: 1/-1;
-                height: 65vh;
-                width: 90%;
+                height: 60vh;
                 max-width: 27em;
                 transform-origin: 50% 300%;
                 backface-visibility: visible;
+                rotate: var(--angle);
 
-                &.card-flip {
-                    animation-name: --card-flip;
-                    animation-duration: 0.3s;
-                    animation-fill-mode: forwards;
-
-                    /* article {
-                        grid-template-columns: 1fr;
-                        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 5em;
-
-                        menu {
-                            transform: rotateY(-180deg);
-                        }
-
-                        h3 {
-                            display: block;
-                        }
-                    } */
-                }
-
-                rotate: -90deg;
 
                 @media (prefers-reduced-motion: no-preference) {
                     transition:
                         rotate .2s,
                         transform .5s;
-                }
-
-                &.middle {
-                    rotate: 0deg;
-                }
-
-                &.left {
-                    rotate: -45deg;
-                }
-
-                &.right {
-                    rotate: 45deg;
                 }
 
                 article {
@@ -745,8 +714,17 @@ header {
                     padding: 0;
 
                     grid-template-columns: 50% 50%;
-                    grid-template-rows: 1fr 3em 3em 5em;
+                    grid-template-rows: 1fr 3em 3em 7em;
                     gap: 0;
+
+                    @media (prefers-reduced-motion: no-preference) {
+                        transition: 0.2s;
+                    }
+
+                    &:hover {
+                        scale: 1.02;
+                        box-shadow: 10px 10px 1em var(--card-shadow);
+                    }
 
                     &.green {
                         background-color: var(--background-green-light);
@@ -791,7 +769,9 @@ header {
                     }
 
                     .card-link {
-                        display: none;
+                        position: relative;
+                        grid-column: 1/-1;
+                        grid-row: 1/-1;
                     }
 
                     menu {
@@ -808,6 +788,19 @@ header {
 
                         button {
                             --background-color: var(--background-medium);
+                            width: 100%;
+                            height: 100%;
+                            z-index: 2;
+                        }
+
+                        li {
+                            width: 3em;
+                            height: 3em;
+
+                            &:nth-of-type(2) {
+                                width: 4em;
+                                height: 4em;
+                            }
                         }
                     }
 
@@ -918,7 +911,7 @@ header {
 /* MARK: List header content page */
 .list-header {
     display: grid;
-    grid-template-columns: 80% 1fr;
+    grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr min-content;
     width: 100%;
 
@@ -935,6 +928,7 @@ header {
     .view-modes {
         grid-column: 2/-1;
         grid-row: 1/-1;
+        place-self: start center;
     }
 
     &.green,
@@ -962,7 +956,7 @@ header {
     top: 5em;
     width: 100%;
     height: 5em;
-    grid-template-columns: 80% min-content min-content;
+    grid-template-columns: 1fr min-content min-content;
     grid-template-rows: min-content;
     display: grid;
     justify-content: space-around;
