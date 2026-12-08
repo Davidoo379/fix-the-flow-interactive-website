@@ -21,7 +21,9 @@
     .hollow-checkbox {
         border-color: var(--background-darker);
 
-        &:checked {}
+        &:checked {
+            background-image: linear-gradient(var(--background-darker));
+        }
     }
 
     .searchable-options-header {
