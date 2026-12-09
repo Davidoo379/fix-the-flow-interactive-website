@@ -20,6 +20,7 @@ quote: I'm unterested in research that bridges te clinical care and social inequ
 experience: 7 years
 biography: Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus esse excepturi quis debitis voluptatibus, dolor natus eveniet tenetur deleniti ipsum ducimus ratione suscipit magnam asperiores! Quibusdam maiores iste reprehenderit sed?
 colorPreference: "pink"
+optionList: "sub-specialism"
 
 ---
 <main class="profile">
@@ -142,6 +143,7 @@ colorPreference: "pink"
             autocomplete="{{ name }}"
           >
         </label>
+        {% set optionList = "sub-specialism" %}
         {% include "searchable-options.njk" %}
         <label class="divider">
           <span>(sub-Specialism):</span>
@@ -152,22 +154,8 @@ colorPreference: "pink"
             value="{{ subSpecialism }}"
           >
         </label>
-        <label class="divider">
-          <span>Institute:</span>
-          <select name="institute">
-            <option value="{{ institute | kebab}}">
-              {{ institute }}
-            </option>
-            <option value="albert-scheitzer-hospital">
-              Albert Scheitzer Hospital
-            </option>
-            <option value="amphia-hospital">Amphia Hospital</option>
-            <option value="beatrix-childrenshospital-umcg">
-              Beatrix Childrenshospital / UMCG
-            </option>
-            <option value="catharina-hospital">Catharina Hospital</option>
-          </select>
-        </label>
+        {% set optionList = "hospital-or-research-institute" %}
+        {% include "searchable-options.njk" %}
         <label>
           <span>Years of experience</span>
           <input
@@ -176,25 +164,8 @@ colorPreference: "pink"
             value="{{ experience }}"
           >
         </label>
-        <label class="divider">
-          <span>Role:</span>
-          <select name="role">
-            <option value="{{ role | kebab}}">
-              {{ role }}
-            </option>
-            <option value="medicla-researcher">Medical researcher</option>
-            <option value="fundamental-researcher">
-              Fundamental researcher
-            </option>
-            <option value="analyst">
-              Analyst
-            </option>
-            <option value="student">
-              Student
-            </option>
-            <option value="catharina-hospital">Catharina Hospital</option>
-          </select>
-        </label>
+        {% set optionList = "role" %}
+        {% include "searchable-options.njk" %}
         <label>
           <span>Linkd-IN</span>
           <input

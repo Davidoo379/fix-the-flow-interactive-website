@@ -1,12 +1,7 @@
----
-options-list: "sub-specialism"
-
----
-
 <fieldset class="searchable-options" id="searchable-options-1">
-  <legend>Title:</legend>
+  <legend>{{ optionList }}:</legend>
   <div class="searchable-options-header">
-    <p>(select a specialism)</p>
+    <p>(select a {{ optionList }})</p>
     <button
       type="button"
       commandfor="searchable-options-1"
@@ -34,7 +29,7 @@ options-list: "sub-specialism"
     </search>
     <ul>
       {% for group in filters %}
-        {% if group.name == 'sub-specialism' %}
+        {% if group.name == optionList %}
           {% for option in group.options %}
             <li class="icon-label">
               <input

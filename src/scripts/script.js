@@ -46,6 +46,7 @@ searchableOptions.forEach((item) => {
         const button = header.querySelector("button svg");
         item.classList.toggle("open");
         button.classList.toggle("flip");
+        console.log(item);
     });
 
 });

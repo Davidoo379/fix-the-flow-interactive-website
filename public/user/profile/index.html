@@ -417,15 +417,11 @@
             autocomplete="Jane Joe"
           >
         </label>
-        ---
-options-list: "sub-specialism"
-
----
-
-<fieldset class="searchable-options" id="searchable-options-1">
-  <legend>Title:</legend>
+        
+        <fieldset class="searchable-options" id="searchable-options-1">
+  <legend>sub-specialism:</legend>
   <div class="searchable-options-header">
-    <p>(select a specialism)</p>
+    <p>(select a sub-specialism)</p>
     <button
       type="button"
       commandfor="searchable-options-1"
@@ -593,22 +589,121 @@ options-list: "sub-specialism"
             value="Gynecology"
           >
         </label>
-        <label class="divider">
-          <span>Institute:</span>
-          <select name="institute">
-            <option value="red-cross-hospital">
-              Red Cross Hospital
-            </option>
-            <option value="albert-scheitzer-hospital">
-              Albert Scheitzer Hospital
-            </option>
-            <option value="amphia-hospital">Amphia Hospital</option>
-            <option value="beatrix-childrenshospital-umcg">
-              Beatrix Childrenshospital / UMCG
-            </option>
-            <option value="catharina-hospital">Catharina Hospital</option>
-          </select>
-        </label>
+        
+        <fieldset class="searchable-options" id="searchable-options-1">
+  <legend>hospital-or-research-institute:</legend>
+  <div class="searchable-options-header">
+    <p>(select a hospital-or-research-institute)</p>
+    <button
+      type="button"
+      commandfor="searchable-options-1"
+      command="--toggle"
+    >
+      <svg
+  width="14"
+  height="8"
+  viewBox="0 0 14 8"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path
+    d="M7.37629 7.37629C7.18876 7.56376 6.93445 7.66907 6.66929 7.66907C6.40412 7.66907 6.14982 7.56376 5.96229 7.37629L0.305288 1.71929C0.209778 1.62704 0.133596 1.5167 0.0811869 1.39469C0.0287779 1.27269 0.00119157 1.14147 3.77564e-05 1.00869C-0.00111606 0.87591 0.0241859 0.744231 0.0744668 0.621335C0.124748 0.498438 0.199001 0.386786 0.292893 0.292893C0.386786 0.199 0.498438 0.124747 0.621334 0.0744663C0.744231 0.0241854 0.87591 -0.00111606 1.00869 3.77571e-05C1.14147 0.00119157 1.27269 0.0287779 1.39469 0.0811869C1.5167 0.133596 1.62704 0.209778 1.71929 0.305288L6.66929 5.25529L11.6193 0.305288C11.8079 0.12313 12.0605 0.0223355 12.3227 0.0246139C12.5849 0.0268924 12.8357 0.132061 13.0211 0.317469C13.2065 0.502877 13.3117 0.75369 13.314 1.01589C13.3162 1.27808 13.2154 1.53069 13.0333 1.71929L7.37629 7.37629Z"
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    fill="currentColor"
+  />
+</svg>
+
+    </button>
+  </div>
+  <div class="searchable-options-list">
+    <search class="search-field">
+      <label for="search-options">
+        <input
+          type="search"
+          name="search-options"
+          id="search-options"
+          placeholder="Search"
+        >
+      </label>
+      <button
+        class="button-plain"
+        type="search"
+      >
+        <svg
+  width="23"
+  height="23"
+  viewBox="0 0 23 23"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path
+    d="M16.9709 17.0033L20.6667 20.6991M19.4992 10.4996C19.4992 12.8864 18.551 15.1755 16.8633 16.8633C15.1755 18.551 12.8864 19.4992 10.4996 19.4992C8.11276 19.4992 5.82367 18.551 4.13592 16.8633C2.44817 15.1755 1.5 12.8864 1.5 10.4996C1.5 8.11276 2.44817 5.82367 4.13592 4.13592C5.82367 2.44817 8.11276 1.5 10.4996 1.5C12.8864 1.5 15.1755 2.44817 16.8633 4.13592C18.551 5.82367 19.4992 8.11276 19.4992 10.4996Z"
+    stroke="currentColor"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
+
+      </button>
+    </search>
+    <ul>
+      
+        
+          
+            <li class="icon-label">
+              <input
+                class="hollow-checkbox"
+                type="radio"
+                name="specialism"
+                id="admiraal-de-ruyter-hospital"
+                commandfor="searchable-options-1"
+                command="--select"
+              >
+              <label for="admiraal-de-ruyter-hospital">Admiraal De Ruyter Hospital</label>
+            </li>
+          
+            <li class="icon-label">
+              <input
+                class="hollow-checkbox"
+                type="radio"
+                name="specialism"
+                id="albert-schweitzer-hospital"
+                commandfor="searchable-options-1"
+                command="--select"
+              >
+              <label for="albert-schweitzer-hospital">Albert Schweitzer hospital</label>
+            </li>
+          
+            <li class="icon-label">
+              <input
+                class="hollow-checkbox"
+                type="radio"
+                name="specialism"
+                id="amalia-childrenshospital-radboudumc"
+                commandfor="searchable-options-1"
+                command="--select"
+              >
+              <label for="amalia-childrenshospital-radboudumc">Amalia Childrenshospital (Radboudumc)</label>
+            </li>
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    </ul>
+  </div>
+</fieldset>
+
         <label>
           <span>Years of experience</span>
           <input
@@ -617,25 +712,121 @@ options-list: "sub-specialism"
             value="7 years"
           >
         </label>
-        <label class="divider">
-          <span>Role:</span>
-          <select name="role">
-            <option value="doctor">
-              Doctor
-            </option>
-            <option value="medicla-researcher">Medical researcher</option>
-            <option value="fundamental-researcher">
-              Fundamental researcher
-            </option>
-            <option value="analyst">
-              Analyst
-            </option>
-            <option value="student">
-              Student
-            </option>
-            <option value="catharina-hospital">Catharina Hospital</option>
-          </select>
-        </label>
+        
+        <fieldset class="searchable-options" id="searchable-options-1">
+  <legend>role:</legend>
+  <div class="searchable-options-header">
+    <p>(select a role)</p>
+    <button
+      type="button"
+      commandfor="searchable-options-1"
+      command="--toggle"
+    >
+      <svg
+  width="14"
+  height="8"
+  viewBox="0 0 14 8"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path
+    d="M7.37629 7.37629C7.18876 7.56376 6.93445 7.66907 6.66929 7.66907C6.40412 7.66907 6.14982 7.56376 5.96229 7.37629L0.305288 1.71929C0.209778 1.62704 0.133596 1.5167 0.0811869 1.39469C0.0287779 1.27269 0.00119157 1.14147 3.77564e-05 1.00869C-0.00111606 0.87591 0.0241859 0.744231 0.0744668 0.621335C0.124748 0.498438 0.199001 0.386786 0.292893 0.292893C0.386786 0.199 0.498438 0.124747 0.621334 0.0744663C0.744231 0.0241854 0.87591 -0.00111606 1.00869 3.77571e-05C1.14147 0.00119157 1.27269 0.0287779 1.39469 0.0811869C1.5167 0.133596 1.62704 0.209778 1.71929 0.305288L6.66929 5.25529L11.6193 0.305288C11.8079 0.12313 12.0605 0.0223355 12.3227 0.0246139C12.5849 0.0268924 12.8357 0.132061 13.0211 0.317469C13.2065 0.502877 13.3117 0.75369 13.314 1.01589C13.3162 1.27808 13.2154 1.53069 13.0333 1.71929L7.37629 7.37629Z"
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    fill="currentColor"
+  />
+</svg>
+
+    </button>
+  </div>
+  <div class="searchable-options-list">
+    <search class="search-field">
+      <label for="search-options">
+        <input
+          type="search"
+          name="search-options"
+          id="search-options"
+          placeholder="Search"
+        >
+      </label>
+      <button
+        class="button-plain"
+        type="search"
+      >
+        <svg
+  width="23"
+  height="23"
+  viewBox="0 0 23 23"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path
+    d="M16.9709 17.0033L20.6667 20.6991M19.4992 10.4996C19.4992 12.8864 18.551 15.1755 16.8633 16.8633C15.1755 18.551 12.8864 19.4992 10.4996 19.4992C8.11276 19.4992 5.82367 18.551 4.13592 16.8633C2.44817 15.1755 1.5 12.8864 1.5 10.4996C1.5 8.11276 2.44817 5.82367 4.13592 4.13592C5.82367 2.44817 8.11276 1.5 10.4996 1.5C12.8864 1.5 15.1755 2.44817 16.8633 4.13592C18.551 5.82367 19.4992 8.11276 19.4992 10.4996Z"
+    stroke="currentColor"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
+
+      </button>
+    </search>
+    <ul>
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+          
+            <li class="icon-label">
+              <input
+                class="hollow-checkbox"
+                type="radio"
+                name="specialism"
+                id="health-professional"
+                commandfor="searchable-options-1"
+                command="--select"
+              >
+              <label for="health-professional">Health Professional</label>
+            </li>
+          
+            <li class="icon-label">
+              <input
+                class="hollow-checkbox"
+                type="radio"
+                name="specialism"
+                id="public-health-policy"
+                commandfor="searchable-options-1"
+                command="--select"
+              >
+              <label for="public-health-policy">Public Health &amp; Policy</label>
+            </li>
+          
+            <li class="icon-label">
+              <input
+                class="hollow-checkbox"
+                type="radio"
+                name="specialism"
+                id="research-roles"
+                commandfor="searchable-options-1"
+                command="--select"
+              >
+              <label for="research-roles">Research Roles</label>
+            </li>
+          
+        
+      
+        
+      
+    </ul>
+  </div>
+</fieldset>
+
         <label>
           <span>Linkd-IN</span>
           <input
