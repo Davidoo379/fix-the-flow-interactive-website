@@ -1100,6 +1100,7 @@ header {
     align-items: center;
     place-self: center;
     inset: 50%;
+    min-width: 20em;
     background-color: var(--background-light);
     padding: 0;
     border-radius: 1em;
