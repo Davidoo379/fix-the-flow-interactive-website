@@ -1172,7 +1172,7 @@ header {
 
 /* MARK: Cards */
 article {
-    max-width: unset;
+    max-width: 96vw;
     user-select: none;
 
     &.green,

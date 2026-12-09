@@ -107,6 +107,7 @@ if (filterFieldset !== null) {
 const viewModeCardsButton = document.querySelector("#view-mode-cards");
 const viewModeListButton = document.querySelector("#view-mode-list");
 const cardList = document.querySelector("main");
+let viewModeCardsOn = false;
 
 if (viewModeCardsButton !== null) {
     viewModeCardsButton.addEventListener("click", ViewModeCards)
@@ -119,6 +120,8 @@ function ViewModeCards() {
 
     viewModeCardsButton.classList.add("active");
     viewModeListButton.classList.remove("active");
+
+    viewModeCardsOn = true;
 }
 function ViewModeList() {
     cardList.classList.add("view-mode-list");
@@ -126,6 +129,8 @@ function ViewModeList() {
 
     viewModeCardsButton.classList.remove("active");
     viewModeListButton.classList.add("active");
+
+    viewModeCardsOn = false;
 }
 
 // MARK: CARD SWIPING
@@ -160,9 +165,11 @@ cardsContainer.addEventListener('touchend', (event) => {
     }
 });
 
-// turn of default prefious page behaviour
+// turn of default prefious page behaviour if matching tool is on
 cardsContainer.addEventListener('touchmove', (event) => {
-    event.preventDefault();
+    if (viewModeCardsOn) {
+        event.preventDefault();
+    }
 }, { passive: false });
 
 const angleGap = 20;
