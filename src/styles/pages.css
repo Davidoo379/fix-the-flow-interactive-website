@@ -26,11 +26,21 @@ main {
 
 section {
     margin: 0;
+    scroll-margin-top: 200em;
 }
 
 /* MARK: User Profile */
 .profile {
     margin-top: 6em;
+
+    @media (min-width: 55em) {
+        margin-top: 0em;
+    }
+
+    section {
+        max-width: 70em;
+        margin-inline: auto;
+    }
 
     .sticky-top {
         position: fixed;
@@ -43,14 +53,47 @@ section {
 
         @media (min-width: 55em) {
             justify-content: start;
+            top: 0em;
         }
     }
 
+    .edit,
     .about-user {
-        margin-block: 9em;
+        margin-block: 10em;
+
+        @media (min-width: 55em) {
+            margin-block: 5em;
+        }
 
         .biography {
             margin-inline: 1em;
+        }
+    }
+
+    .edit {
+        .mesh-terms {
+            li {
+                display: flex;
+                align-items: center;
+
+                button {
+                    padding: 0;
+                    display: grid;
+                    place-items: center;
+
+                    svg {
+                        height: 2em;
+                        width: 2em;
+                    }
+                }
+            }
+        }
+
+        menu {
+            button {
+                width: 2.5em;
+                height: 2.5em;
+            }
         }
     }
 
