@@ -137,20 +137,26 @@ section {
     padding: 3em;
     background-color: var(--background-light);
     border-radius: 2em 2em 0em 0em;
-    padding-block: 0;
-    overflow: visible;
-    margin-top: 5.5em;
-    height: 83vh;
-    min-height: max-content;
-    margin-bottom: 5.5em;
+    padding: 0;
+    margin-block: 5.5em;
+
+    @media (min-width: 55em) {
+        margin-top: 1em;
+        margin-bottom: 0em;
+        padding-bottom: 5em;
+    }
 
 
     form {
         display: grid;
+        height: 100%;
+        padding-inline: 3em;
 
         >fieldset {
             grid-column: 1/-1;
             grid-row: 1/-1;
+            scroll-margin-top: 20em;
+            margin-top: 0;
 
             >fieldset {
                 div {
@@ -253,7 +259,7 @@ section {
         }
 
         >button {
-            margin-top: 1em;
+            margin-block: 1em;
             padding: 1em;
             --background-color: var(--background-blue);
         }
@@ -273,10 +279,12 @@ section {
     nav {
         margin: 0;
         padding-bottom: 1em;
-        padding-top: 0em;
+        padding-top: 1em;
+        padding-inline: 3em;
 
         menu {
             display: flex;
+            margin: 0;
 
             a {
                 padding: 1em;
