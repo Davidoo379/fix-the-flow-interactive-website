@@ -47,7 +47,11 @@ section {
     }
 
     .about-user {
-        margin-top: 9em;
+        margin-block: 9em;
+
+        .biography {
+            margin-inline: 1em;
+        }
     }
 
     .search-options {

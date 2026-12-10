@@ -1370,7 +1370,7 @@ article {
         top: calc(var(--y) * 1px);
         left: calc(var(--x) * 1px);
         box-shadow: 0em 0em 1em var(--background-darkest);
-        z-index: 10;
+        z-index: 11;
         width: 23em;
         height: 18em;
         pointer-events: none;
