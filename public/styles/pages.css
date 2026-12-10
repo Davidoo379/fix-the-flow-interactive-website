@@ -262,6 +262,12 @@ section {
             display: block;
         }
 
+        .toggle-field {
+            input {
+                height: auto;
+            }
+        }
+
     }
 
     nav {
