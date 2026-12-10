@@ -1,21 +1,36 @@
 <nav>
-  <a class="button-flat" title="home" href="{{'/' | url}}">
+  <a
+    class="button-flat {% if page.url == '/' %} active {% endif %}"
+    title="home"
+    href="{{'/' | url}}"
+  >
     <span>Home</span>
     {% include "svgs/house.njk" %}
   </a>
-  <a class="button-flat" title="profile" href="{{'/user/profile' | url}}">
+  <a
+    class="button-flat {% if page.url == '/user/profile/' %} active {% endif %}"
+    title="profile"
+    href="{{'/user/profile' | url}}"
+  >
     <span>Profile</span>
     {% include "svgs/person.njk" %}
   </a>
   <a
-    class="button-flat create"
+    class="button-flat create {% if page.url == '/user/create-opportunity/' %} active {% endif %}"
     title="create opportunity"
     href="{{'/user/create-opportunity' | url}}"
   >
     <span>Create</span>
     {% include "svgs/plus.njk" %}
   </a>
-  <a class="button-flat" title="settings" href="{{'/user/settings' | url}}">
+  <a
+    class="
+      button-flat
+      {% if page.url == '/user/settings/' %} active {% endif %}
+    "
+    title="settings"
+    href="{{'/user/settings' | url}}"
+  >
     <span>Settings</span>
     {% include "svgs/kog.njk" %}
   </a>

@@ -12,20 +12,35 @@
     <span>Close</span>
     {% include 'svgs/x.njk' %}
   </button>
-  <a class="opportunities button-plain" href="{{'/opportunities' | url}}">
+  <a
+    class='
+      opportunities button-plain
+      {% if page.url == "/opportunities/" %} active {% endif %}
+    '
+    href="{{'/opportunities' | url}}"
+  >
     <span>Opportunities</span>
     {% include 'svgs/airhorn.njk' %}
   </a>
 
   <a
-    class="events-and-conventions button-plain"
+    class='
+      events-and-conventions button-plain
+      {% if page.url == "/events/" %} active {% endif %}
+    '
     href="{{'/events' | url}}"
   >
     <span>Events & conventions</span>
     {% include 'svgs/calendar.njk' %}
   </a>
 
-  <a class="colleagues button-plain" href="{{'/colleagues' | url}}">
+  <a
+    class='
+      colleagues button-plain
+      {% if page.url == "/colleagues/" %} active {% endif %}
+    '
+    href="{{'/colleagues' | url}}"
+  >
     <span>Colleagues</span>
     {% include 'svgs/group.njk' %}
   </a>

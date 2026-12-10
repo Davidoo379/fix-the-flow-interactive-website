@@ -382,6 +382,7 @@ header {
                 padding: 0;
                 flex-direction: column-reverse;
                 text-align: center;
+                padding-inline: .25em;
             }
 
             --background-color: transparent;
@@ -392,6 +393,7 @@ header {
             }
 
             &:hover,
+            &.active,
             &:focus-visible {
                 color: var(--text-lightest);
 

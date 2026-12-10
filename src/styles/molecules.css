@@ -211,3 +211,15 @@
     }
 
 }
+
+.vertical-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    p {
+        max-width: 10em;
+        text-align: center;
+    }
+}
