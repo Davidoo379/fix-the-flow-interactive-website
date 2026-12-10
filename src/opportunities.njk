@@ -38,7 +38,7 @@ layout: "base.njk"
       </p>
     </div>
 
-    <h2>367 opportunities</h2>
+    <h2>{{ collections.opportunitie | length }} opportunities</h2>
     <ul>
       {%- for card in collections.opportunity -%}
         <li>

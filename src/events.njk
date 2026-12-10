@@ -23,7 +23,7 @@ layout: "base.njk"
         {% endif %}
       {%- endfor -%}
     </form>
-    <button class="button-raised result" onclick="submitColleaguesFilters()">
+    <button class="button-raised result">
       show results
     </button>
   </aside>
@@ -39,16 +39,16 @@ layout: "base.njk"
       <menu class="view-modes">
         <button
           class="button-raised"
-          onclick="alert = 'Implementation missing'"
+          id="view-mode-map"
         >
           {% include "svgs/map-pin.njk" %}
         </button>
-        <button class="button-raised active">
+        <button class="button-raised active" id="view-mode-list">
           {% include "svgs/dot-list.njk" %}
         </button>
       </menu>
     </div>
-    <h2>367 events</h2>
+    <h2>{{ collections.event | length }} events</h2>
     <ul class="wide-list">
       {% for time in times %}
         <li>
@@ -63,6 +63,11 @@ layout: "base.njk"
       {% endfor %}
       {{ timeData | dump }}
     </ul>
+    <iframe
+      src="https://www.google.com/maps/d/u/0/embed?mid=1f0GIgFuNx-tCrJ1NnZJ--_Mkw9W7iQE&ehbc=2E312F&noprof=1"
+      width="640"
+      height="480"
+    ></iframe>
     <div class="loading">
       <p>Loading more events</p>
       <div class="spinner">

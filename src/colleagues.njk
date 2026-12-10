@@ -49,7 +49,7 @@ layout: "base.njk"
         </button>
       </menu>
     </div>
-    <h2>367 colleagues</h2>
+    <h2>{{ collections.colleague | length }} colleagues</h2>
     <ul>
       {%- for card in collections.colleague -%}
         <li>

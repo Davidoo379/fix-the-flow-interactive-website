@@ -107,13 +107,15 @@ if (filterFieldset !== null) {
 // MARK: MATCHING VIEW MODE
 const viewModeCardsButton = document.querySelector("#view-mode-cards");
 const viewModeListButton = document.querySelector("#view-mode-list");
+const viewModeMapButton = document.querySelector("#view-mode-map");
 const cardList = document.querySelector("main");
 let viewModeCardsOn = false;
 
-if (viewModeCardsButton !== null) {
-    viewModeCardsButton.addEventListener("click", ViewModeCards)
-    viewModeListButton.addEventListener("click", ViewModeList)
-}
+
+viewModeCardsButton?.addEventListener("click", ViewModeCards)
+viewModeMapButton?.addEventListener("click", ViewModeMap)
+viewModeListButton?.addEventListener("click", ViewModeList)
+
 
 function ViewModeCards() {
     cardList.classList.add("view-mode-cards");
@@ -127,11 +129,20 @@ function ViewModeCards() {
 function ViewModeList() {
     cardList.classList.add("view-mode-list");
     cardList.classList.remove("view-mode-cards");
+    cardList.classList.remove("view-mode-map");
 
-    viewModeCardsButton.classList.remove("active");
     viewModeListButton.classList.add("active");
+    viewModeCardsButton?.classList.remove("active");
+    viewModeMapButton?.classList.remove("active");
 
     viewModeCardsOn = false;
+}
+function ViewModeMap() {
+    cardList.classList.add("view-mode-map");
+    cardList.classList.remove("view-mode-list");
+
+    viewModeMapButton.classList.add("active");
+    viewModeListButton.classList.remove("active");
 }
 
 // MARK: CARD SWIPING
@@ -251,5 +262,3 @@ cardArticles.forEach((button, i) => {
         button.querySelector("svg:nth-of-type(2)").classList.toggle("hidden");
     })
 });
-
-
