@@ -175,6 +175,10 @@ section {
                 align-items: center;
                 padding-bottom: .5em;
                 margin-top: 1em;
+
+                &.toggle-layout-compact {
+                    display: grid;
+                }
             }
 
             legend {
