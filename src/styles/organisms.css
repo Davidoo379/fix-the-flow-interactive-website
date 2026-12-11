@@ -680,7 +680,7 @@ header {
         grid-template-columns: 1fr 50%;
         grid-template-rows: 5em 1fr;
 
-        margin-inline: 1em;
+        margin-inline: 0em;
 
         .list-header {
             grid-column: 2/-1;
@@ -695,6 +695,7 @@ header {
             place-items: center;
             overflow: clip;
             padding: .5em;
+            margin-top: 0em;
 
             /* MARK: restyling for matching tool */
             >li {
