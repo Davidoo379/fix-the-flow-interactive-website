@@ -169,7 +169,6 @@ cardsContainer.addEventListener('touchend', (event) => {
     const diff = event.changedTouches[0].screenX - startX;
     if (Math.abs(diff) < threshold) return;
     if (diff > 0) {
-        console.log('swipe right');
         turnLeft();
     }
     else {
