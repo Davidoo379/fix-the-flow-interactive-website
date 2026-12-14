@@ -1,5 +1,9 @@
 <article draggable="true" class="card-layout-opportunity">
   <a class="card-link" href="{{ card.url | url }}">Open Card</a>
+  <p class="card-hint icon-label">
+    <span>Learn more</span>
+    {% include "svgs/arrow-left.njk" %}
+  </p>
   <cite>
     <span>{{ card.data.name }}</span>
     <span class="role">{{ card.data.role }}</span>

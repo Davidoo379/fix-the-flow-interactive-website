@@ -3,6 +3,10 @@
   class="card-layout-colleague-image {{ card.data.colorPreference }}"
 >
   <a class="card-link" href="{{ card.url | url }}">Open Card</a>
+  <p class="card-hint icon-label">
+    <span>Learn more</span>
+    {% include "svgs/arrow-left.njk" %}
+  </p>
   <img
     class="image-pill-vertical-wide"
     src="{{ card.data.image | url}}"

@@ -137,6 +137,7 @@
         column-gap: 2em;
         padding: 1em;
         align-items: stretch;
+        max-width: 60em;
 
         li {
             flex-basis: 40%;
@@ -1388,5 +1389,4 @@ article {
             animation-duration: 1s;
         }
     }
-
 }
