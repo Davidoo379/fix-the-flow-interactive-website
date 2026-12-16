@@ -8,7 +8,7 @@ This is a project making a netwerking platform for doctors in childcare. In assi
 </table>
 
 ## 👷‍♀️ Client
-Two Docotors in childcare, Mischa Koenen and Lotte van Liempt. They Propsose the idea of a netwerking platform to the KvK. They saw a problem where there wasnt a formal modern netwerking solution for doctors in childcare. Because doctors are getting younger and expect a modern networking solution wihtin there expertise.
+Two Doctors in childcare, Mischa Koenen and Lotte van Liempt. They Propsose the idea of a netwerking platform to the KvK. They saw a problem where there wasnt a formal modern netwerking solution for doctors in childcare. Because doctors are getting younger and expect a modern networking solution wihtin there expertise.
 ## ❓ Design question
 What does a netwerking platform for doctors in childcare, that connects doctors and shows them events and opportunities to work together need to realize that?
 ## 📄 Table of contents
