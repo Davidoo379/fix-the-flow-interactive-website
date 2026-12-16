@@ -17,7 +17,7 @@ What does a netwerking platform for doctors in childcare, that connects doctors 
 ## 🤝 Original handoff
 From the start of the project we were profided with a design of a CMD student that was very worked out, tested and discussed with the client.
 - [Figma Design](https://www.figma.com/design/EJEXRWKJcgaRjUzIWEhgq9/OVERDRACHT-Pediaconnect--FINAL-version-NVK-kleuren-?node-id=4020-24859&t=u8HkYAZRkSugcDo1-1)
-- [Documentation]([https://icthva-my.sharepoint.com/:v:/g/personal/p_f_buis_hva_nl/IQDFP6Ps4x4qT658w_pVBYK8AaXEs3TRXIgYOjiAmfaips0](https://icthva-my.sharepoint.com/:b:/g/personal/p_f_buis_hva_nl/IQDJ5Pmr_yvhQbMVRp9LfNgfATTNZhkl5znzZL5kGbwsb8k))
+- [Documentation](https://icthva-my.sharepoint.com/:b:/g/personal/p_f_buis_hva_nl/IQDJ5Pmr_yvhQbMVRp9LfNgfATTNZhkl5znzZL5kGbwsb8k)
 - [Video 1](https://icthva-my.sharepoint.com/:v:/g/personal/p_f_buis_hva_nl/IQDFP6Ps4x4qT658w_pVBYK8AaXEs3TRXIgYOjiAmfaips0)
 - [Video 2](https://icthva-my.sharepoint.com/:v:/g/personal/p_f_buis_hva_nl/IQAwQdf0vgJZRq2yKMv0tbg4AVnHHhwrAnaHlehg4W_rIeE)
 ## 🥅 The goal
