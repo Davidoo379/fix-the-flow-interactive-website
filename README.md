@@ -1,21 +1,32 @@
-# Interactive Website
-
-Ontwerp en maak een interactieve website voor een opdrachtgever.
-
-De instructie vind je in: [WIKI](https://github.com/fdnd-task/fix-the-flow-interactive-website/wiki)
-
-# Titel
-<!-- Geef je project een titel en schrijf in één zin wat het is -->
-
-## Beschrijving
-<!-- In de Beschrijving staat hoe je project er uit ziet, hoe het werkt en wat je er mee kan. -->
-<!-- Voeg een mooie poster visual toe 📸 -->
-<!-- Voeg een link toe naar Github Pages 🌐-->
-
-## Kenmerken
-<!-- Bij Kenmerken staat welke technieken zijn gebruikt en hoe. Wat is de HTML structuur? Wat zijn de belangrijkste dingen in CSS? Wat is er met JS gedaan en hoe? -->
-
-## Bronnen
+# About Project Pediaconnect
+This is a project making a netwerking platform for doctors in childcare. In assignment voor two doctors in childcare that proposed the idea to the KvK. This is a static website with no real data or funcionalities. To achieve this, we have used a combination of tachnieks.
+## 👷‍♀️ Client
+## ❓ Design question
+## 📄 Table of contents
+- [Client](#-client)
+- [Design question](#-design-question)
+- [Original handoff](#-original-handoff)
+- [The goal](#-the-goal)
+- [Achienced](#-achienced)
+- [Future Steps](#-future-steps)
+- [Project structure](#-project-structure)
+- [Sources](#-sources)
+- [Licentie](#licentie)
+## 🤝 Original handoff
+## 🥅 The goal
+## 🏆 Achienced
+## 🔭 Future Steps
+## 🏛 Project structure
+### Technics or Technologies
+## 🔗 Sources
+### Assosiated Repos
+#### My Repo's
+#### Shared Team Repo's
+#### Teammember Repo's
+### Figma
+### Documentations
+### Tools
+### AI
 
 ## Licentie
 
