@@ -16,14 +16,14 @@ What does a netwerking platform for doctors in childcare, that connects doctors 
 - [Licentie](#licentie)
 ## 🤝 Original handoff
 From the start of the project we were profided with a design of a CMD student that was very worked out, tested and discussed with the client.
-- Figma Design: (https://www.figma.com/design/EJEXRWKJcgaRjUzIWEhgq9/OVERDRACHT-Pediaconnect--FINAL-version-NVK-kleuren-?node-id=4020-24859&t=u8HkYAZRkSugcDo1-1)
-- Documentation: ([https://icthva-my.sharepoint.com/:v:/g/personal/p_f_buis_hva_nl/IQDFP6Ps4x4qT658w_pVBYK8AaXEs3TRXIgYOjiAmfaips0](https://icthva-my.sharepoint.com/:b:/g/personal/p_f_buis_hva_nl/IQDJ5Pmr_yvhQbMVRp9LfNgfATTNZhkl5znzZL5kGbwsb8k))
-- Video 1: (https://icthva-my.sharepoint.com/:v:/g/personal/p_f_buis_hva_nl/IQDFP6Ps4x4qT658w_pVBYK8AaXEs3TRXIgYOjiAmfaips0)
-- Video 2: (https://icthva-my.sharepoint.com/:v:/g/personal/p_f_buis_hva_nl/IQAwQdf0vgJZRq2yKMv0tbg4AVnHHhwrAnaHlehg4W_rIeE)
+- [Figma Design](https://www.figma.com/design/EJEXRWKJcgaRjUzIWEhgq9/OVERDRACHT-Pediaconnect--FINAL-version-NVK-kleuren-?node-id=4020-24859&t=u8HkYAZRkSugcDo1-1)
+- [Documentation]([https://icthva-my.sharepoint.com/:v:/g/personal/p_f_buis_hva_nl/IQDFP6Ps4x4qT658w_pVBYK8AaXEs3TRXIgYOjiAmfaips0](https://icthva-my.sharepoint.com/:b:/g/personal/p_f_buis_hva_nl/IQDJ5Pmr_yvhQbMVRp9LfNgfATTNZhkl5znzZL5kGbwsb8k))
+- [Video 1](https://icthva-my.sharepoint.com/:v:/g/personal/p_f_buis_hva_nl/IQDFP6Ps4x4qT658w_pVBYK8AaXEs3TRXIgYOjiAmfaips0)
+- [Video 2](https://icthva-my.sharepoint.com/:v:/g/personal/p_f_buis_hva_nl/IQAwQdf0vgJZRq2yKMv0tbg4AVnHHhwrAnaHlehg4W_rIeE)
 ## 🥅 The goal
 The goal of this project is to take the orginal design and look what structure is need to make a static website using HTML, CSS and JS. Taking a look if the design is accesible and follow the rules of the web.
 ## 🏆 Achienced
-In the design there were 12 pages and in this project there are 7 of the pages but not all are fully developted. Here is a overview of what pages have been made.
+In the design there were 12 pages and in this project there are 7 of the pages but not all are fully developted. Here is a overview of what pages have been made. [Live site](https://davidoo379.github.io/fix-the-flow-interactive-website/)
 | Page                 | Progress                              |
 |----------------------|---------------------------------------|
 | Login                | ❌ Missing                            |
@@ -167,25 +167,92 @@ There are parts on the design that needed some aditinal improvements or removing
 </table>
 
 ## 🔭 Future Steps
+Many pages have not been realised yet. You can see that [here](#-achienced). Also many small edgecases have not been styled yet. But from the extra additions and improvements that weren't in the original design are:
+- Adding labels to all icon buttons and other things from [this issue](https://github.com/Davidoo379/fix-the-flow-interactive-website/issues/8).
+- Discussed points in [this issue](https://github.com/Davidoo379/fix-the-flow-interactive-website/issues/13)
+Also all this project was worked in this [Board](https://github.com/users/Davidoo379/projects/1) with all the issues.
 ## 🏛 Project structure
-
 ```mermaid
 graph TD;
-    Dashboard-->Collegues;
-    Dashboard-->Events;
-    Dashboard-->Profile;
-    Dashboard-->Opportunities;
+    Login[Login] --> Dashboard([Dashboard]);
+    Dashboard --> Colleagues([Colleagues]);
+    Colleagues --> Colleague[Colleague];
+    Dashboard --> Events([Events]);
+    Events --> Event[Event];
+    Dashboard --> Opportunities([Opportunities]);
+    Opportunities --> Project[Project];
+    Opportunities --> OpenQuestion[Open question];
+    Dashboard --> Profile[Profile];
+    Dashboard --> Settings[Settings];
 ```
 ### Technics or Technologies
+This project is made with [11ty](https://www.11ty.dev) so there is a backside folder that is writen in [Nunjucks](https://mozilla.github.io/nunjucks/) used to generate the static website. THe resulting website is in HTML, CSS and JS.
+- [Source folder](https://github.com/Davidoo379/fix-the-flow-interactive-website/edit/main/src)
+- [Generated static site folder](https://github.com/Davidoo379/fix-the-flow-interactive-website/edit/main/public)
 ## 🔗 Sources
 ### Assosiated Repos
+This project has been developed in multiply repositories as a team but the sites are individual.
 #### My Repo's
+- [Repo 1](https://github.com/Davidoo379/the-client-website)
+- [Repo 2](https://github.com/Davidoo379/all-human-accessible-website)
+- [Repo 3](https://github.com/Davidoo379/look-and-feel-corporate-identity)
+- [Repo 4(This Repo)](https://github.com/Davidoo379/fix-the-flow-interactive-website)
 #### Shared Team Repo's
+- [Styleguide used here](https://github.com/Davidoo379/look-and-feel-styleguide)
+- [Styleguide used by other half of the team](https://github.com/toonicwesley/look-and-feel-styleguide)
 #### Teammember Repo's
+[Rick377](https://github.com/Rick377/):
+- [Repo 1](https://github.com/Rick377/the-client-website)
+- [Repo 2](https://github.com/Rick377/all-human-accessible-website)
+- [Repo 3](https://github.com/Rick377/look-and-feel-corporate-identity)
+- [Repo 4](https://github.com/Rick377/fix-the-flow-interactive-website)
+
+[Chahedddd](https://github.com/Chahedddd/):
+- [Repo 1](https://github.com/Chahedddd/the-client-website)
+- [Repo 2](https://github.com/Chahedddd/all-human-accessible-website)
+- [Repo 3](https://github.com/Chahedddd/look-and-feel-corporate-identity)
+- [Repo 4](https://github.com/Chahedddd/fix-the-flow-interactive-website)
+
+[SambalSamss](https://github.com/SambalSamss/):
+- [Repo 1](https://github.com/SambalSamss/the-client-website)
+- [Repo 2](https://github.com/SambalSamss/all-human-accessible-website)
+- [Repo 3](https://github.com/SambalSamss/look-and-feel-corporate-identity)
+- [Repo 4](https://github.com/SambalSamss/fix-the-flow-interactive-website)
+
+[toonicwesley](https://github.com/toonicwesley/):
+- [Repo 1](https://github.com/toonicwesley/the-client-website)
+- [Repo 2](https://github.com/toonicwesley/all-human-accessible-website)
+- [Repo 3](https://github.com/toonicwesley/look-and-feel-corporate-identity)
+- [Repo 4](https://github.com/toonicwesley/fix-the-flow-interactive-website)
+
+[savannahvheld](https://github.com/savannahvheld/):
+- [Repo 1](https://github.com/savannahvheld/the-client-website)
+- [Repo 2](https://github.com/savannahvheld/all-human-accessible-website)
+- [Repo 3](https://github.com/savannahvheld/look-and-feel-corporate-identity)
+- [Repo 4](https://github.com/savannahvheld/fix-the-flow-interactive-website)
+
+[XinJuliette](https://github.com/XinJuliette/):
+- [Repo 1](https://github.com/XinJuliette/the-client-website)
+- [Repo 2](https://github.com/XinJuliette/all-human-accessible-website)
+- [Repo 3](https://github.com/XinJuliette/look-and-feel-corporate-identity)
+- [Repo 4](https://github.com/XinJuliette/fix-the-flow-interactive-website)
+
+### Handover
+- [Figma Design](https://www.figma.com/design/EJEXRWKJcgaRjUzIWEhgq9/OVERDRACHT-Pediaconnect--FINAL-version-NVK-kleuren-?node-id=4020-24859&t=u8HkYAZRkSugcDo1-1)
+- [Documentation](https://icthva-my.sharepoint.com/:b:/g/personal/p_f_buis_hva_nl/IQDJ5Pmr_yvhQbMVRp9LfNgfATTNZhkl5znzZL5kGbwsb8k)
+- [Video 1](https://icthva-my.sharepoint.com/:v:/g/personal/p_f_buis_hva_nl/IQDFP6Ps4x4qT658w_pVBYK8AaXEs3TRXIgYOjiAmfaips0)
+- [Video 2](https://icthva-my.sharepoint.com/:v:/g/personal/p_f_buis_hva_nl/IQAwQdf0vgJZRq2yKMv0tbg4AVnHHhwrAnaHlehg4W_rIeE)
 ### Figma
+- [Inventoriasation](https://www.figma.com/design/N38oJoMkVccTdzwRz3x3PP/FDND-Interface-Inventory-Sprint-4--Copy-?node-id=9-5&t=jPh2IP9xouDQkR6m-1)
 ### Documentations
+- [11ty](https://www.11ty.dev)
+- [Nunjucks](https://mozilla.github.io/nunjucks/)
+- [Mozilla development Network](https://developer.mozilla.org/en-US/)
 ### Tools
+- [CSS Easing Wizard](https://easingwizard.com/)
 ### AI
+- [Claude](https://claude.ai/)
+- [ChatGPT](https://chatgpt.com/)
 
 ## Licentie
 
