@@ -1,6 +1,11 @@
 # About Project Pediaconnect
 This is a project making a netwerking platform for doctors in childcare. In assignment voor two doctors in childcare that proposed the idea to the KvK. A designer had made a design for the website that was passed on. This is a static website with no real data or funcionalities. To achieve this, we have used a combination of tachnieks.
-<img width="1537" height="776" alt="image" src="https://github.com/user-attachments/assets/ee6c42ed-bc8f-410d-8203-711bded9a777" />
+<table>
+    <tr>
+    <td><img width="1537" height="776" alt="image" src="https://github.com/user-attachments/assets/ee6c42ed-bc8f-410d-8203-711bded9a777" /></td>
+    <td><img width="410" height="778" alt="image" src="https://github.com/user-attachments/assets/3617b84c-2e2e-4179-bf41-1a9aa474b27a" /></td>
+  </tr>
+</table>
 
 ## 👷‍♀️ Client
 Two Docotors in childcare, Mischa Koenen and Lotte van Liempt. They Propsose the idea of a netwerking platform to the KvK. They saw a problem where there wasnt a formal modern netwerking solution for doctors in childcare. Because doctors are getting younger and expect a modern networking solution wihtin there expertise.
