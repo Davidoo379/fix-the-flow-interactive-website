@@ -176,7 +176,7 @@ There are parts on the design that needed some aditinal improvements or removing
 ## 🔭 Future Steps
 Many pages have not been realised yet. You can see that [here](#-achienced). Also many small edgecases have not been styled yet. But from the extra additions and improvements that weren't in the original design are:
 - Adding labels to all icon buttons and other things from [this issue](https://github.com/Davidoo379/fix-the-flow-interactive-website/issues/8).
-- Discussed points in [this issue](https://github.com/Davidoo379/fix-the-flow-interactive-website/issues/13) <strong>IMPORTANT</strong>
+- Discussed points in [this issue](https://github.com/Davidoo379/fix-the-flow-interactive-website/issues/13) <strong>IMPORTANT</strong><br>
 Also all this project was worked in this [Board](https://github.com/users/Davidoo379/projects/1) with all the issues.
 ## 🏛 Project structure
 ```mermaid
