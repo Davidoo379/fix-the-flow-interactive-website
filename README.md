@@ -8,7 +8,7 @@ This is a project making a netwerking platform for doctors in childcare. In assi
 </table>
 
 ## 👷‍♀️ Client
-Two Doctors in childcare, Mischa Koenen and Lotte van Liempt. They Propsose the idea of a netwerking platform to the KvK. They saw a problem where there wasnt a formal modern netwerking solution for doctors in childcare. Because doctors are getting younger and expect a modern networking solution wihtin there expertise.
+Two Doctors in childcare, Mischa Koenen, Lotte van Liempt and Lisanne. They Propsose the idea of a netwerking platform to the KvK. They saw a problem where there wasnt a formal modern netwerking solution for doctors in childcare. Because doctors are getting younger and expect a modern networking solution wihtin there expertise.
 ## ❓ Design question
 What does a netwerking platform for doctors in childcare, that connects doctors and shows them events and opportunities to work together need to realize that?
 ## 📄 Table of contents
@@ -16,7 +16,7 @@ What does a netwerking platform for doctors in childcare, that connects doctors 
 - [Design question](#-design-question)
 - [Original handoff](#-original-handoff)
 - [The goal](#-the-goal)
-- [Achienced](#-achienced)
+- [Achieved](#-achieved)
 - [Future Steps](#-future-steps)
 - [Project structure](#-project-structure)
 - [Sources](#-sources)
@@ -29,7 +29,7 @@ From the start of the project we were profided with a design of a CMD student th
 - [Video 2](https://icthva-my.sharepoint.com/:v:/g/personal/p_f_buis_hva_nl/IQAwQdf0vgJZRq2yKMv0tbg4AVnHHhwrAnaHlehg4W_rIeE)
 ## 🥅 The goal
 The goal of this project is to take the orginal design and look what structure is need to make a static website using HTML, CSS and JS. Taking a look if the design is accesible and follow the rules of the web.
-## 🏆 Achienced
+## 🏆 Achieved
 In the design there were 12 pages and in this project there are 7 of the pages but not all are fully developted. Here is a overview of what pages have been made. [Live site](https://davidoo379.github.io/fix-the-flow-interactive-website/)
 | Page                 | Progress                              |
 |----------------------|---------------------------------------|
