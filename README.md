@@ -199,50 +199,29 @@ This project is made with [11ty](https://www.11ty.dev) so there is a backside fo
 ## 🔗 Sources
 ### Assosiated Repos
 This project has been developed in multiply repositories as a team but the sites are individual.
-#### My Repo's
-- [Repo 1](https://github.com/Davidoo379/the-client-website)
-- [Repo 2](https://github.com/Davidoo379/all-human-accessible-website)
-- [Repo 3](https://github.com/Davidoo379/look-and-feel-corporate-identity)
-- [Repo 4(This Repo)](https://github.com/Davidoo379/fix-the-flow-interactive-website)
 #### Shared Team Repo's
 - [Styleguide used here](https://github.com/Davidoo379/look-and-feel-styleguide)
 - [Styleguide used by other half of the team](https://github.com/toonicwesley/look-and-feel-styleguide)
+
+#### My Repo's
+| Repo | Link |
+|------|------|
+| Repo 1 | [the-client-website](https://github.com/Davidoo379/the-client-website) |
+| Repo 2 | [all-human-accessible-website](https://github.com/Davidoo379/all-human-accessible-website) |
+| Repo 3 | [look-and-feel-corporate-identity](https://github.com/Davidoo379/look-and-feel-corporate-identity) |
+| Repo 4 (This Repo) | [fix-the-flow-interactive-website](https://github.com/Davidoo379/fix-the-flow-interactive-website) |
+
 #### Teammember Repo's
-[Rick377](https://github.com/Rick377/):
-- [Repo 1](https://github.com/Rick377/the-client-website)
-- [Repo 2](https://github.com/Rick377/all-human-accessible-website)
-- [Repo 3](https://github.com/Rick377/look-and-feel-corporate-identity)
-- [Repo 4](https://github.com/Rick377/fix-the-flow-interactive-website)
+| Teammember | Repo 1 | Repo 2 | Repo 3 | Repo 4 |
+|------------|--------|--------|--------|--------|
+| [Rick377](https://github.com/Rick377/) | [Repo 1](https://github.com/Rick377/the-client-website) | [Repo 2](https://github.com/Rick377/all-human-accessible-website) | [Repo 3](https://github.com/Rick377/look-and-feel-corporate-identity) | [Repo 4](https://github.com/Rick377/fix-the-flow-interactive-website) |
+| [Chahedddd](https://github.com/Chahedddd/) | [Repo 1](https://github.com/Chahedddd/the-client-website) | [Repo 2](https://github.com/Chahedddd/all-human-accessible-website) | [Repo 3](https://github.com/Chahedddd/look-and-feel-corporate-identity) | [Repo 4](https://github.com/Chahedddd/fix-the-flow-interactive-website) |
+| [SambalSamss](https://github.com/SambalSamss/) | [Repo 1](https://github.com/SambalSamss/the-client-website) | [Repo 2](https://github.com/SambalSamss/all-human-accessible-website) | [Repo 3](https://github.com/SambalSamss/look-and-feel-corporate-identity) | [Repo 4](https://github.com/SambalSamss/fix-the-flow-interactive-website) |
+| [toonicwesley](https://github.com/toonicwesley/) | [Repo 1](https://github.com/toonicwesley/the-client-website) | [Repo 2](https://github.com/toonicwesley/all-human-accessible-website) | [Repo 3](https://github.com/toonicwesley/look-and-feel-corporate-identity) | [Repo 4](https://github.com/toonicwesley/fix-the-flow-interactive-website) |
+| [savannahvheld](https://github.com/savannahvheld/) | [Repo 1](https://github.com/savannahvheld/the-client-website) | [Repo 2](https://github.com/savannahvheld/all-human-accessible-website) | [Repo 3](https://github.com/savannahvheld/look-and-feel-corporate-identity) | [Repo 4](https://github.com/savannahvheld/fix-the-flow-interactive-website) |
+| [XinJuliette](https://github.com/XinJuliette/) | [Repo 1](https://github.com/XinJuliette/the-client-website) | [Repo 2](https://github.com/XinJuliette/all-human-accessible-website) | [Repo 3](https://github.com/XinJuliette/look-and-feel-corporate-identity) | [Repo 4](https://github.com/XinJuliette/fix-the-flow-interactive-website) |
 
-[Chahedddd](https://github.com/Chahedddd/):
-- [Repo 1](https://github.com/Chahedddd/the-client-website)
-- [Repo 2](https://github.com/Chahedddd/all-human-accessible-website)
-- [Repo 3](https://github.com/Chahedddd/look-and-feel-corporate-identity)
-- [Repo 4](https://github.com/Chahedddd/fix-the-flow-interactive-website)
-
-[SambalSamss](https://github.com/SambalSamss/):
-- [Repo 1](https://github.com/SambalSamss/the-client-website)
-- [Repo 2](https://github.com/SambalSamss/all-human-accessible-website)
-- [Repo 3](https://github.com/SambalSamss/look-and-feel-corporate-identity)
-- [Repo 4](https://github.com/SambalSamss/fix-the-flow-interactive-website)
-
-[toonicwesley](https://github.com/toonicwesley/):
-- [Repo 1](https://github.com/toonicwesley/the-client-website)
-- [Repo 2](https://github.com/toonicwesley/all-human-accessible-website)
-- [Repo 3](https://github.com/toonicwesley/look-and-feel-corporate-identity)
-- [Repo 4](https://github.com/toonicwesley/fix-the-flow-interactive-website)
-
-[savannahvheld](https://github.com/savannahvheld/):
-- [Repo 1](https://github.com/savannahvheld/the-client-website)
-- [Repo 2](https://github.com/savannahvheld/all-human-accessible-website)
-- [Repo 3](https://github.com/savannahvheld/look-and-feel-corporate-identity)
-- [Repo 4](https://github.com/savannahvheld/fix-the-flow-interactive-website)
-
-[XinJuliette](https://github.com/XinJuliette/):
-- [Repo 1](https://github.com/XinJuliette/the-client-website)
-- [Repo 2](https://github.com/XinJuliette/all-human-accessible-website)
-- [Repo 3](https://github.com/XinJuliette/look-and-feel-corporate-identity)
-- [Repo 4](https://github.com/XinJuliette/fix-the-flow-interactive-website)
+In the "My Repo's" table I used the repo names as the link text, since there's only one row per repo. If you'd rather keep "Repo 1" to "Repo 4" there too, swap the link text back.
 
 ### Handover
 - [Figma Design](https://www.figma.com/design/EJEXRWKJcgaRjUzIWEhgq9/OVERDRACHT-Pediaconnect--FINAL-version-NVK-kleuren-?node-id=4020-24859&t=u8HkYAZRkSugcDo1-1)
